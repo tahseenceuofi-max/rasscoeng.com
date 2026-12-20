@@ -27,6 +27,15 @@ p{margin:0}a{color:inherit}img{display:block;max-width:100%}ul,ol{margin:0;paddi
 .lead{font-size:clamp(17px,1.5vw,19px);color:var(--muted);max-width:60ch;margin-top:16px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:4px;border:1.5px solid currentColor;background:none;color:inherit;font-family:inherit;font-weight:600;font-size:16px;line-height:1;text-decoration:none;cursor:pointer}
 .btn.cu{background:var(--cu);border-color:var(--cu);color:#fff}
+.slider{position:relative;height:100%}
+.track{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.track::-webkit-scrollbar{display:none}
+.sl{flex:0 0 100%;min-width:0;margin:0;position:relative;scroll-snap-align:start}
+.sl img{width:100%;height:100%;object-fit:cover;display:block}
+.sl .cap{position:absolute;left:0;right:0;bottom:0;padding:40px 160px 16px 20px;color:#fff;font-size:14px;line-height:1.35;background:linear-gradient(transparent,rgba(7,26,48,.88))}
+.sl-nav{position:absolute;right:12px;bottom:10px;z-index:2;display:flex;align-items:center;gap:6px}
+.sl-nav button{width:44px;height:44px;border:0;border-radius:50%;background:rgba(255,255,255,.94);color:var(--deep);font-size:26px;line-height:1;display:grid;place-items:center;cursor:pointer}
+.dots{display:flex;gap:6px;margin:0 2px}.dots i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.5)}.dots i.on{background:#fff}
 :focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 .top :focus-visible,.hero :focus-visible,.rec :focus-visible,.con :focus-visible,.foot :focus-visible{outline-color:var(--cu2)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
@@ -120,6 +129,9 @@ p{margin:0}a{color:inherit}img{display:block;max-width:100%}ul,ol{margin:0;paddi
 .ch .mimg{position:relative;margin:0 0 22px}
 .ch .mimg img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
 .ch .mimg figcaption{margin-top:8px;font-size:14px;color:var(--muted)}
+.ch .mslide{aspect-ratio:4/3;border-radius:6px;overflow:hidden;background:var(--deep)}
+.ch .mslide .sl img{aspect-ratio:auto;border-radius:0}
+.ch .mslide .sl .cap{margin:0;color:#fff;padding-right:150px}
 .ch .kick{font-size:15px;color:var(--cu);font-weight:600;margin-bottom:10px}
 .ch h3{max-width:20ch}
 .ch p.txt{margin-top:16px;color:var(--muted);max-width:56ch}
@@ -154,12 +166,21 @@ p{margin:0}a{color:inherit}img{display:block;max-width:100%}ul,ol{margin:0;paddi
   </div>
 
   <div class="story">
-    <div class="stage" aria-hidden="true">
+    <div class="stage">
       <div class="frame">
         <figure class="shot on" data-k="refrigeration"><img src="img/coldstore-interior.jpg" alt=""><img class="inset" src="img/walkin-doors.jpg" alt=""><figcaption>Cold store with ceiling evaporators and storage racks</figcaption></figure>
         <figure class="shot" data-k="aircon"><img src="img/chiller-blue-pipes.jpg" alt="" loading="lazy"><img class="inset" src="img/ahu-ducts.jpg" alt="" loading="lazy"><figcaption>Air-cooled water chiller with insulated headers</figcaption></figure>
         <figure class="shot" data-k="marine"><img src="img/ship-titumir.jpg" alt="" loading="lazy"><img class="inset" src="img/ship-hull.jpg" alt="" loading="lazy"><figcaption>Passenger vessels at the shipyard</figcaption></figure>
-        <figure class="shot" data-k="fabrication"><img src="img/condunit-blue.jpg" alt="" loading="lazy"><img class="inset" src="img/control-panel.jpg" alt="" loading="lazy"><figcaption>Condensing unit on a custom frame, with a motor control panel</figcaption></figure>
+        <div class="shot" data-k="fabrication">
+        <div class="slider">
+          <div class="track" tabindex="0" aria-label="Fabrication photos, use arrow keys to browse">
+            <figure class="sl"><img src="img/toll-plaza-rfid.jpg" alt="Toll plaza with white steel arches, booths and RFID lanes" loading="lazy"><figcaption class="cap">Toll plaza fabricated by Rassco, Mayor Hanif Flyover, Dhaka</figcaption></figure>
+            <figure class="sl"><img src="img/condunit-blue.jpg" alt="Condensing unit with a large fan, compressor and gauges on a blue steel frame" loading="lazy"><figcaption class="cap">Condensing unit on a custom frame</figcaption></figure>
+            <figure class="sl"><img src="img/control-panel.jpg" alt="Open motor control panel with contactors, relays and terminal rows" loading="lazy"><figcaption class="cap">Motor control panel</figcaption></figure>
+          </div>
+          <div class="sl-nav"><button type="button" class="prev" aria-label="Previous photo">&#8249;</button><span class="dots" aria-hidden="true"></span><button type="button" class="next" aria-label="Next photo">&#8250;</button></div>
+        </div>
+        </div>
         <figure class="shot" data-k="environment"><img src="img/processing-hall.jpg" alt="" loading="lazy"><img class="inset" src="img/rooftop-chiller.jpg" alt="" loading="lazy"><figcaption>Food processing hall</figcaption></figure>
         <figure class="shot" data-k="kitchen"><img src="img/kitchen-hood.jpg" alt="" loading="lazy"><img class="inset" src="img/salad-bar.jpg" alt="" loading="lazy"><figcaption>Stainless-steel kitchen exhaust hood and a refrigerated salad counter</figcaption></figure>
       </div>
@@ -202,7 +223,16 @@ p{margin:0}a{color:inherit}img{display:block;max-width:100%}ul,ol{margin:0;paddi
       </article>
 
       <article class="ch" id="fabrication" data-k="fabrication">
-        <figure class="mimg"><img src="img/condunit-blue.jpg" alt="Condensing unit with a large fan, compressor and gauges on a blue steel frame" loading="lazy"><figcaption>Condensing unit on a custom frame</figcaption></figure>
+        <div class="mimg mslide">
+        <div class="slider">
+          <div class="track" tabindex="0" aria-label="Fabrication photos, use arrow keys to browse">
+            <figure class="sl"><img src="img/toll-plaza-rfid.jpg" alt="Toll plaza with white steel arches, booths and RFID lanes" loading="lazy"><figcaption class="cap">Toll plaza fabricated by Rassco, Mayor Hanif Flyover, Dhaka</figcaption></figure>
+            <figure class="sl"><img src="img/condunit-blue.jpg" alt="Condensing unit with a large fan, compressor and gauges on a blue steel frame" loading="lazy"><figcaption class="cap">Condensing unit on a custom frame</figcaption></figure>
+            <figure class="sl"><img src="img/control-panel.jpg" alt="Open motor control panel with contactors, relays and terminal rows" loading="lazy"><figcaption class="cap">Motor control panel</figcaption></figure>
+          </div>
+          <div class="sl-nav"><button type="button" class="prev" aria-label="Previous photo">&#8249;</button><span class="dots" aria-hidden="true"></span><button type="button" class="next" aria-label="Next photo">&#8250;</button></div>
+        </div>
+        </div>
         <p class="kick">Engineering custom fabrication</p>
         <h3>What the catalogue doesn't have, we build</h3>
         <p class="txt">Our workshop builds condensing units on welded frames, control panels, steel structures and canopies, often in place of imported equipment.</p>
@@ -323,7 +353,7 @@ p{margin:0}a{color:inherit}img{display:block;max-width:100%}ul,ol{margin:0;paddi
   <div class="gal-grid">
     <figure class="wide"><img src="img/hero-chiller-plant.jpg" alt="Bank of air-cooled chillers with pumps and large insulated chilled-water pipes" loading="lazy"><figcaption>Chiller plant with pumps and insulated chilled-water mains</figcaption></figure>
     <figure class="tall"><img src="img/condunits-green.jpg" alt="Two green condensing units with four fans each and black scroll compressors" loading="lazy"><figcaption>Twin condensing units with scroll compressors</figcaption></figure>
-    <figure><img src="img/toll-plaza.jpg" alt="Toll plaza canopy with white arches over traffic lanes" loading="lazy"><figcaption>Toll plaza, Mayor Hanif Flyover, Dhaka</figcaption></figure>
+    <figure><img src="img/toll-plaza.jpg" alt="Toll plaza canopy with white arches over traffic lanes" loading="lazy"><figcaption>Toll plaza fabricated by Rassco, Mayor Hanif Flyover, Dhaka</figcaption></figure>
     <figure><img src="img/unit-coolers.jpg" alt="Two white unit coolers with fans and copper coils" loading="lazy"><figcaption>Unit coolers ready for installation</figcaption></figure>
     <figure><img src="img/coldroom-exterior.jpg" alt="White PU-panel cold room with a stainless-steel door" loading="lazy"><figcaption>PU-panel cold room</figcaption></figure>
     <figure><img src="img/chiller-shed.jpg" alt="Air-cooled chiller and pumps under a red roofed shed" loading="lazy"><figcaption>Chiller and pumps under a service shed</figcaption></figure>
@@ -427,6 +457,15 @@ input:focus,select:focus,textarea:focus{outline:3px solid rgba(29,111,224,.35);b
 .two{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
 @media(min-width:600px){.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
 #fmsg{font-size:15px;color:var(--muted)}
+.map{margin-top:clamp(40px,6vw,64px);display:grid;gap:22px 48px;grid-template-columns:minmax(0,1fr)}
+.map h3{font-size:clamp(22px,2.2vw,28px)}
+.map-head p{color:var(--sod);margin-top:8px}
+.map-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.map-btns .btn:not(.cu){color:#fff;border-color:rgba(255,255,255,.5)}
+.map-frame{position:relative;width:100%;aspect-ratio:4/3;border-radius:8px;overflow:hidden;background:var(--deep) radial-gradient(circle at 50% 45%,rgba(54,195,247,.18),transparent 60%)}
+.map-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map-ph{position:absolute;inset:auto 0 50% 0;text-align:center;color:var(--sod);font-size:15px;padding:0 20px}
+@media(min-width:900px){.map{grid-template-columns:minmax(0,4fr) minmax(0,8fr);align-items:center}.map-frame{aspect-ratio:16/10}}
 .visits{margin-top:clamp(40px,6vw,64px);padding-top:28px;border-top:1px solid var(--lined);display:flex;flex-wrap:wrap;gap:12px 32px;align-items:center}
 .visits p{color:var(--sod);font-size:15px}
 .visits img{max-width:100%;height:auto;width:auto}
@@ -457,6 +496,17 @@ input:focus,select:focus,textarea:focus{outline:3px solid rgba(29,111,224,.35);b
     <button class="btn cu" type="submit">Write the email</button>
     <p id="fmsg" role="status">This opens your email app with your details filled in, addressed to talukdermsi@yahoo.com.</p>
   </form>
+</div>
+<div class="wrap map">
+  <div class="map-head">
+    <h3>Find us in Pallabi, Dhaka</h3>
+    <p>Plot 48, Road 01, Block D, Section 12, Pallabi, Dhaka-1216</p>
+    <div class="map-btns"><a class="btn cu" href="https://www.google.com/maps/dir/?api=1&amp;destination=23.8296472,90.3761854">Get directions</a><a class="btn" href="https://www.google.com/maps/place/Rassco+Engineering+Limited/@23.8296472,90.3736105,758m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3755c6cb6b23cc8d:0x78e92f92282c05a0!8m2!3d23.8296472!4d90.3761854!16s%2Fg%2F11bxjchbx3">Open in Google Maps</a></div>
+  </div>
+  <div class="map-frame">
+    <p class="map-ph">The interactive map loads here on rasscoeng.com.</p>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2998.6379030716535!2d90.3761854!3d23.8296472!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c6cb6b23cc8d%3A0x78e92f92282c05a0!2sRassco%20Engineering%20Limited!5e1!3m2!1sen!2sus!4v1797754697466!5m2!1sen!2sus" title="Satellite map showing Rassco Engineering Limited in Section 12, Pallabi, Dhaka" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+  </div>
 </div>
 <div class="wrap visits">
   <p>Visitors to rasscoeng.com, by country</p>
@@ -507,6 +557,39 @@ input:focus,select:focus,textarea:focus{outline:3px solid rgba(29,111,224,.35);b
   btns.forEach(b => b.addEventListener('click', () => {
     document.getElementById(b.dataset.k).scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
   }));
+
+  // photo sliders (fabrication): native scroll-snap, buttons, arrow keys, gentle autoplay when on screen
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.slider').forEach(sl => {
+    const track = sl.querySelector('.track');
+    const n = track.children.length;
+    const dots = sl.querySelector('.dots');
+    dots.innerHTML = Array.from({ length: n }, () => '<i></i>').join('');
+    const dot = [...dots.children];
+    let timer = null, stopped = false;
+    const at = () => Math.round(track.scrollLeft / Math.max(track.clientWidth, 1));
+    const go = i => track.scrollTo({ left: ((i + n) % n) * track.clientWidth, behavior: reduce ? 'auto' : 'smooth' });
+    const mark = () => { const i = at(); dot.forEach((d, j) => d.classList.toggle('on', j === i)); };
+    const stop = () => { stopped = true; clearInterval(timer); timer = null; };
+    track.addEventListener('scroll', () => requestAnimationFrame(mark), { passive: true });
+    sl.querySelector('.prev').addEventListener('click', () => { stop(); go(at() - 1); });
+    sl.querySelector('.next').addEventListener('click', () => { stop(); go(at() + 1); });
+    track.addEventListener('keydown', e => {
+      if (e.key === 'ArrowRight') { e.preventDefault(); stop(); go(at() + 1); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); stop(); go(at() - 1); }
+    });
+    track.addEventListener('pointerdown', stop, { passive: true });
+    mark();
+    if (!reduce) {
+      const shot = sl.closest('.shot');
+      const sliderObs = new IntersectionObserver(es => es.forEach(e => {
+        if (e.isIntersecting && !stopped && !timer) {
+          timer = setInterval(() => { if (!shot || shot.classList.contains('on')) go(at() + 1); }, 4500);
+        } else if (!e.isIntersecting) { clearInterval(timer); timer = null; }
+      }), { threshold: 0.5 });
+      sliderObs.observe(sl);
+    }
+  });
 
   // enquiry form: compose an email (the site has no server)
   const form = document.getElementById('enq');
