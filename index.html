@@ -3,231 +3,529 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RASSCO Engineering</title>
-<meta name="description" content="RASSCO Engineering: engineering design, inspection and project support for buildings and infrastructure.">
+<title>Rassco Engineering Limited</title>
+<meta name="description" content="Rassco Engineering Limited designs, builds, installs and maintains industrial refrigeration, cold storage, air conditioning, chillers, marine HVAC, kitchen and environment systems across Bangladesh since 1983.">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="theme-color" content="#071a30">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#0a2540;--bg2:#0e2d4d;--deep:#071b30;--ink:#fff;--soft:#c3d3e2;--sky:#8fd3ff;--pink:#ff5c8a;--line:rgba(143,211,255,.25)}
+:root{color-scheme:light;--deep:#0b2340;--deep2:#0f2e52;--deeper:#071a30;--blue:#1d6fe0;--ice:#eaf3f9;--ink:#0d1b2a;--muted:#46586a;--sod:#bcd0e3;--cu:#c0652a;--cu2:#36c3f7;--line:#d3e0ea;--lined:rgba(170,210,240,.2)}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:24px;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
-h1,h2{font-weight:300;line-height:1.05;margin:0;letter-spacing:-.015em}
-h1{font-size:clamp(44px,6vw,66px)}
-h2{font-size:clamp(32px,4vw,46px)}
-h3{font-size:20px;font-weight:500;line-height:1.3;margin:0 0 6px}
-p{margin:0}a{color:inherit}svg{display:block;max-width:100%}
-.band{padding-block:clamp(44px,6vw,92px);padding-inline:max(5vw,16px)}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 "Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.05;font-stretch:112%;letter-spacing:-.01em}
+h1{font-size:clamp(38px,5.4vw,58px);font-weight:700}
+h2{font-size:clamp(32px,4vw,48px);font-weight:700}
+h3{font-size:clamp(24px,2.4vw,30px);font-weight:700;line-height:1.12}
+p{margin:0}a{color:inherit}img{display:block;max-width:100%}ul,ol{margin:0;padding:0;list-style:none}
+.band{padding-block:clamp(56px,8vw,112px);padding-inline:max(5vw,16px)}
 .wrap{max-width:1240px;margin-inline:auto}
-.axis{display:grid;gap:28px 56px;grid-template-columns:minmax(0,1fr)}
-@media(min-width:860px){.axis{grid-template-columns:minmax(0,4fr) minmax(0,8fr)}}
-.intro{color:var(--soft);margin-top:14px;max-width:34ch}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:4px;border:1.5px solid var(--sky);background:none;color:var(--ink);font-family:inherit;font-size:16px;font-weight:500;text-decoration:none;cursor:pointer}
-.btn.pri{background:var(--pink);border-color:var(--pink);color:var(--bg)}
-.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:19px;letter-spacing:.02em}.brand span{font-weight:300;letter-spacing:0}
-.links{display:flex;flex-wrap:wrap;gap:4px 8px}.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;text-decoration:none;color:var(--soft)}.links a:hover{color:var(--ink)}
-:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.lead{font-size:clamp(17px,1.5vw,19px);color:var(--muted);max-width:60ch;margin-top:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:4px;border:1.5px solid currentColor;background:none;color:inherit;font-family:inherit;font-weight:600;font-size:16px;line-height:1;text-decoration:none;cursor:pointer}
+.btn.cu{background:var(--cu);border-color:var(--cu);color:#fff}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.top :focus-visible,.hero :focus-visible,.rec :focus-visible,.con :focus-visible,.foot :focus-visible{outline-color:var(--cu2)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
-<header id="top" class="band hero">
+<header class="top">
 <style>
-.hero{padding-top:clamp(16px,2vw,28px)}
-.nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;margin-bottom:clamp(28px,5vw,64px)}
-.nav .links{margin-right:-10px}
-.hgrid{display:grid;gap:36px 56px;align-items:center;grid-template-columns:minmax(0,1fr)}
-@media(min-width:860px){.hgrid{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}
-.lede{font-size:clamp(18px,1.6vw,20px);color:var(--soft);margin-top:22px;max-width:36ch}
-.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.note{font-size:13px;color:var(--soft);opacity:.85;margin-top:22px;max-width:44ch}
-.plate{margin:0;border:1px solid var(--line);background:var(--bg)}
-.tb{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);font-size:13px;color:var(--soft)}
-.tb span{padding:9px 12px;border-left:1px solid var(--line)}.tb span:first-child{border-left:0;color:var(--ink);font-weight:500}
+.top{position:sticky;top:0;z-index:20;background:rgba(7,26,48,.94);backdrop-filter:saturate(1.3) blur(8px);color:#fff;padding-inline:max(5vw,16px)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo img{width:132px;height:auto}
+.logo span{font-size:13px;line-height:1.2;color:var(--sod);border-left:1px solid var(--lined);padding-left:12px}
+.menu{display:flex;align-items:center;gap:4px}
+.menu a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;color:var(--sod);font-size:16px}
+.menu a:hover{color:#fff}
+.menu .call{color:#fff;border:1.5px solid var(--cu2);border-radius:4px;margin-left:10px;font-weight:600}
+.mtog{display:none;min-height:44px;padding:0 14px;border:1.5px solid var(--lined);border-radius:4px;background:none;color:#fff;font-family:inherit;font-weight:600;font-size:16px;cursor:pointer}
+@media(max-width:960px){
+ .mtog{display:inline-flex;align-items:center}
+ .menu{display:none;position:absolute;left:0;right:0;top:68px;flex-direction:column;align-items:stretch;background:var(--deeper);padding:8px max(5vw,16px) 18px;border-top:1px solid var(--lined)}
+ .top.open .menu{display:flex}
+ .menu .call{margin:8px 0 0;justify-content:center}
+}
+@media(max-width:420px){.logo span{display:none}}
 </style>
-<nav class="wrap nav" aria-label="Main">
-  <a class="brand" href="#top" aria-label="RASSCO Engineering, home">
-    <svg width="30" height="26" viewBox="0 0 30 26" fill="none" stroke="#8fd3ff" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M2 24 15 2l13 22Z M8.5 13h13 M15 2v22 M8.5 13 15 24l6.5-11"/></svg>
-    RASSCO <span>Engineering</span>
+<div class="wrap">
+  <a class="logo" href="#home" aria-label="Rassco Engineering Limited, home">
+    <img src="img/rassco-logo.svg" alt="RASSCO" width="132" height="26"><span>Engineering<br>Limited</span>
   </a>
-  <div class="links"><a href="#services">Services</a><a href="#process">How we work</a><a href="#contact">Contact</a></div>
-</nav>
-<div class="wrap hgrid">
-  <div>
-    <h1>RASSCO Engineering</h1>
-    <p class="lede">Structural and civil engineering design, inspection and project support for buildings and infrastructure.</p>
-    <div class="ctas"><a class="btn pri" href="#contact">Contact us</a><a class="btn" href="#services">See services</a></div>
-    <p class="note">Sample wording: the services, phone number and hours on this page are placeholders until RASSCO's own details are added.</p>
-  </div>
-  <figure class="plate">
-    <svg viewBox="0 0 640 400" role="img" aria-labelledby="dwg">
-      <title id="dwg">Line drawing of a steel truss footbridge between two banks, with span and height dimension lines</title>
-      <defs>
-        <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#8fd3ff" stroke-opacity=".09"/></pattern>
-        <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#17527f"/><stop offset="1" stop-color="#0b2a49"/></linearGradient>
-        <linearGradient id="bank" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d4e7a"/><stop offset="1" stop-color="#0f3354"/></linearGradient>
-        <radialGradient id="sun"><stop offset="0" stop-color="#8fd3ff" stop-opacity=".35"/><stop offset="1" stop-color="#8fd3ff" stop-opacity="0"/></radialGradient>
-      </defs>
-      <rect width="640" height="400" fill="url(#grid)"/>
-      <circle cx="150" cy="58" r="54" fill="url(#sun)"/>
-      <circle cx="150" cy="58" r="16" fill="#8fd3ff" opacity=".35"/>
-      <path d="M0 240C70 222 140 236 220 226S380 210 460 226 590 232 640 218V300H0Z" fill="#123a60" opacity=".75"/>
-      <rect x="0" y="300" width="640" height="100" fill="url(#water)"/>
-      <path d="M128 312H512L494 324H146Z" fill="#061a30" opacity=".6"/>
-      <g stroke="#8fd3ff" stroke-opacity=".35" stroke-width="2" stroke-linecap="round"><path d="M190 340h60M300 352h90M440 336h44M226 374h70M392 384h76"/></g>
-      <path d="M0 262H86L128 400H0Z" fill="url(#bank)"/>
-      <path d="M86 262 128 400H104L76 290Z" fill="#071b30" opacity=".55"/>
-      <path d="M640 262H554L512 400H640Z" fill="url(#bank)"/>
-      <g stroke="#8fd3ff" stroke-width="1.5" stroke-opacity=".7"><path d="M0 262H86M554 262H640M554 262 512 400"/></g>
-      <rect x="64" y="246" width="512" height="6" fill="#8fd3ff" opacity=".25"/>
-      <path d="M70 252l-8 10h16ZM570 252l-8 10h16Z" fill="#8fd3ff"/>
-      <g fill="none" stroke="#8fd3ff" stroke-linejoin="round" stroke-linecap="round">
-        <path d="M70 246 120 156H520L570 246Z" stroke-width="3.5"/>
-        <path d="M170 156V246M220 156V246M270 156V246M320 156V246M370 156V246M420 156V246M470 156V246M120 156V246M520 156V246" stroke-width="2"/>
-        <path d="M120 156 170 246M170 156 220 246M220 156 270 246M270 156 320 246M520 156 470 246M470 156 420 246M420 156 370 246M370 156 320 246" stroke-width="2"/>
-      </g>
-      <g stroke="#8fd3ff" stroke-width="1.2">
-        <path d="M70 92V238M570 92V238M528 156H608M580 246H608" stroke-dasharray="4 4" stroke-opacity=".55"/>
-        <path d="M70 106H570M598 156V246"/>
-        <path d="M64 112l12-12M564 112l12-12M592 162l12-12M592 252l12-12"/>
-      </g>
-      <g font-family="Hanken Grotesk, system-ui, sans-serif" font-size="17">
-        <text x="320" y="96" text-anchor="middle" fill="#8fd3ff">Span 50.0 m</text>
-        <text x="605" y="207" fill="#8fd3ff">9 m</text>
-        <text x="320" y="146" text-anchor="middle" fill="#fff" font-size="16">Top chord</text>
-        <text x="166" y="285" fill="#fff" font-size="16">Deck</text>
-        <text x="12" y="292" fill="#fff" font-size="15">Abutment</text>
-      </g>
-      <circle cx="320" cy="246" r="13" fill="none" stroke="#ff5c8a" stroke-width="2.5"/>
-      <path d="M329 256 378 288H396" fill="none" stroke="#ff5c8a" stroke-width="1.8"/>
-      <text x="400" y="293" fill="#ff5c8a" font-family="Hanken Grotesk, system-ui, sans-serif" font-size="16">Midspan check</text>
-    </svg>
-    <figcaption class="tb"><span>RASSCO Engineering</span><span>Footbridge elevation</span><span>Illustration</span></figcaption>
-  </figure>
+  <button class="mtog" id="mtog" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu" aria-label="Main">
+    <a href="#services">Services</a><a href="#process">How we work</a><a href="#projects">Projects</a><a href="#clients">Clients</a><a href="#about">About</a><a href="#contact">Contact</a>
+    <a class="call" href="tel:+8801713065755">+880 1713-065755</a>
+  </nav>
 </div>
 </header>
 
+<section id="home" class="hero">
+<style>
+.hero{position:relative;color:#fff;background:var(--deep) url(img/hero-chiller-plant.jpg) center/cover no-repeat;min-height:clamp(560px,86vh,820px);display:flex;align-items:center;padding:clamp(60px,9vw,120px) max(5vw,16px) clamp(150px,16vw,190px)}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,26,48,.96) 0%,rgba(9,32,58,.86) 38%,rgba(11,35,64,.42) 70%,rgba(11,35,64,.18) 100%)}
+.hero .wrap{position:relative;width:100%}
+.hero .in{max-width:640px}
+.hero h1{max-width:15ch}
+.hero .lead{color:#d4e3f1;margin-top:22px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.hero .ctas .btn:not(.cu){color:#fff;border-color:rgba(255,255,255,.55)}
+.since{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px;font-size:15px;color:var(--sod)}
+.since::before{content:"";width:28px;height:2px;background:var(--cu2)}
+@media(max-width:700px){.hero::before{background:linear-gradient(180deg,rgba(7,26,48,.9),rgba(9,32,58,.82) 60%,rgba(7,26,48,.95))}}
+</style>
+<div class="wrap">
+  <div class="in">
+    <p class="since">Dhaka, Bangladesh, since 1983</p>
+    <h1>Complete refrigeration and HVAC, built in&#8209;house</h1>
+    <p class="lead">Rassco Engineering designs, fabricates, installs and maintains industrial refrigeration, air conditioning, marine HVAC, kitchen and environment systems for hotels, hospitals, food processors, shipyards and public projects across Bangladesh.</p>
+    <div class="ctas"><a class="btn cu" href="#contact">Request a site visit</a><a class="btn" href="#services">Explore our services</a></div>
+  </div>
+</div>
+</section>
+
+<section class="stats" aria-label="Rassco in figures">
+<style>
+.stats{position:relative;z-index:2;margin-top:clamp(-130px,-12vw,-110px);padding-inline:max(5vw,16px)}
+.stats ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));background:var(--deep2);color:#fff;border-radius:6px;overflow:hidden;box-shadow:0 24px 48px -24px rgba(7,26,48,.6)}
+.stats li{padding:26px clamp(16px,2.4vw,32px);border-top:1px solid var(--lined);border-left:1px solid var(--lined)}
+.stats li:nth-child(-n+2){border-top:0}.stats li:nth-child(odd){border-left:0}
+.stats b{display:block;font-size:clamp(30px,3.4vw,42px);font-weight:700;font-stretch:110%;line-height:1}
+.stats span{display:block;margin-top:10px;font-size:15px;color:var(--sod);line-height:1.4}
+@media(min-width:860px){.stats ul{grid-template-columns:repeat(4,minmax(0,1fr))}.stats li{border-top:0!important;border-left:1px solid var(--lined)!important}.stats li:first-child{border-left:0!important}}
+</style>
+<ul class="wrap">
+  <li><b>1983</b><span>Founded as Rassco Engineering Works, incorporated in 1999</span></li>
+  <li><b>10,000 MT</b><span>Cold storage built for BADC, five stores of 2,000 MT</span></li>
+  <li><b>100 RT</b><span>Central AC built for a sea-going passenger cruise ship</span></li>
+  <li><b>60+</b><span>Clients in hospitality, health, food, industry and government</span></li>
+</ul>
+</section>
+
 <section id="services" class="band svc">
 <style>
-.svc{background:var(--bg2)}
-.slist{list-style:none;margin:0;padding:0;display:grid;gap:0 40px;grid-template-columns:minmax(0,1fr)}
-@media(min-width:600px){.slist{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.slist li{border-top:1px solid var(--line);padding:22px 0 30px;display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 18px}
-.slist svg{width:40px;height:40px;margin-top:2px}
-.slist p{color:var(--soft)}
+.svc{padding-top:clamp(72px,9vw,120px)}
+.svc-head{display:grid;gap:12px 56px;margin-bottom:clamp(32px,5vw,56px)}
+@media(min-width:900px){.svc-head{grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:end}.svc-head .lead{margin:0}}
+.story{display:grid;gap:56px}
+.stage{display:none}
+.chapters{display:grid;gap:64px}
+.ch{scroll-margin-top:90px}
+.ch .mimg{position:relative;margin:0 0 22px}
+.ch .mimg img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
+.ch .mimg figcaption{margin-top:8px;font-size:14px;color:var(--muted)}
+.ch .kick{font-size:15px;color:var(--cu);font-weight:600;margin-bottom:10px}
+.ch h3{max-width:20ch}
+.ch p.txt{margin-top:16px;color:var(--muted);max-width:56ch}
+.incl{display:grid;gap:8px 24px;margin-top:22px;font-size:16px}
+.incl li{position:relative;padding-left:22px}
+.incl li::before{content:"";position:absolute;left:0;top:.55em;width:9px;height:9px;border:2px solid var(--blue);border-radius:50%}
+.proof{display:grid;gap:4px;margin-top:26px;padding-top:18px;border-top:1px solid var(--line)}
+.proof b{font-size:clamp(26px,2.6vw,34px);font-weight:700;font-stretch:110%;color:var(--cu);line-height:1.05}
+.proof span{color:var(--ink);font-size:16px}
+@media(min-width:560px){.incl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:900px){
+ .story{grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:56px;align-items:start}
+ .stage{display:flex;flex-direction:column;gap:14px;position:sticky;top:88px;height:calc(100vh - 112px);max-height:780px}
+ .frame{position:relative;flex:1;border-radius:8px;overflow:hidden;background:var(--deep)}
+ .shot{position:absolute;inset:0;margin:0;opacity:0;transition:opacity .7s ease}
+ .shot.on{opacity:1}
+ .shot>img:not(.inset){width:100%;height:100%;object-fit:cover}
+ .shot .inset{position:absolute;right:18px;bottom:62px;width:36%;aspect-ratio:4/3;object-fit:cover;border:5px solid #fff;border-radius:6px;box-shadow:0 18px 40px -12px rgba(0,0,0,.55)}
+ .shot figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 20px 14px;color:#fff;font-size:14px;background:linear-gradient(transparent,rgba(7,26,48,.85))}
+ .idx{display:flex;flex-wrap:wrap;gap:6px}
+ .idx button{min-height:44px;padding:0 11px;border:1.5px solid var(--line);border-radius:4px;background:#fff;color:var(--muted);font-family:inherit;font-weight:500;font-size:14px;cursor:pointer}
+ .idx button[aria-current=true]{background:var(--deep);border-color:var(--deep);color:#fff}
+ .ch{min-height:min(84vh,760px);display:flex;flex-direction:column;justify-content:center;padding-block:40px}
+ .ch .mimg{display:none}
+ .chapters{gap:0}
+}
 </style>
-<div class="wrap axis">
-  <div>
-    <h2>Services</h2>
-    <p class="intro">From a single beam calculation to a full design package for a new site.</p>
+<div class="wrap">
+  <div class="svc-head">
+    <h2>Six disciplines, one engineering team</h2>
+    <p class="lead">From a single walk-in freezer to a 2,000 MT cold store or a ship's central HVAC, the same team designs, builds, commissions and maintains the system.</p>
   </div>
-  <ul class="slist">
-    <li>
-      <svg viewBox="0 0 40 40" fill="none" stroke="#8fd3ff" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h24v5h-9.5v18H32v5H8v-5h9.5V11H8Z"/></svg>
-      <div><h3>Structural design</h3><p>Calculations and drawings for new buildings, extensions and alterations, ready for permit and construction.</p></div>
-    </li>
-    <li>
-      <svg viewBox="0 0 40 40" fill="none" stroke="#8fd3ff" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 30c6-4 10-4 16 0s10 4 16 0M4 21c6-4 10-4 16 0s10 4 16 0M4 12c6-4 10-4 16 0s10 4 16 0"/></svg>
-      <div><h3>Civil and site works</h3><p>Grading, drainage, retaining walls and foundations planned around the conditions on your site.</p></div>
-    </li>
-    <li>
-      <svg viewBox="0 0 40 40" fill="none" stroke="#8fd3ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="17" cy="17" r="11"/><path d="M25 25l10 10M12 13l4 4-3 3 5 4"/></svg>
-      <div><h3>Inspection and assessment</h3><p>Condition surveys of existing structures, with a clear written report on what needs attention.</p></div>
-    </li>
-    <li>
-      <svg viewBox="0 0 40 40" fill="none" stroke="#8fd3ff" stroke-linecap="round" aria-hidden="true"><path d="M5 4v32" stroke-width="2"/><path d="M11 10h14M17 20h16M23 30h12" stroke-width="5"/></svg>
-      <div><h3>Project management</h3><p>Scheduling, contractor coordination and site visits from tender through to handover.</p></div>
-    </li>
-  </ul>
+
+  <div class="story">
+    <div class="stage" aria-hidden="true">
+      <div class="frame">
+        <figure class="shot on" data-k="refrigeration"><img src="img/coldstore-interior.jpg" alt=""><img class="inset" src="img/walkin-doors.jpg" alt=""><figcaption>Cold store with ceiling evaporators and storage racks</figcaption></figure>
+        <figure class="shot" data-k="aircon"><img src="img/chiller-blue-pipes.jpg" alt="" loading="lazy"><img class="inset" src="img/ahu-ducts.jpg" alt="" loading="lazy"><figcaption>Air-cooled water chiller with insulated headers</figcaption></figure>
+        <figure class="shot" data-k="marine"><img src="img/ship-titumir.jpg" alt="" loading="lazy"><img class="inset" src="img/ship-hull.jpg" alt="" loading="lazy"><figcaption>Passenger vessels at the shipyard</figcaption></figure>
+        <figure class="shot" data-k="fabrication"><img src="img/condunit-blue.jpg" alt="" loading="lazy"><img class="inset" src="img/control-panel.jpg" alt="" loading="lazy"><figcaption>Condensing unit on a custom frame, with a motor control panel</figcaption></figure>
+        <figure class="shot" data-k="environment"><img src="img/processing-hall.jpg" alt="" loading="lazy"><img class="inset" src="img/rooftop-chiller.jpg" alt="" loading="lazy"><figcaption>Food processing hall</figcaption></figure>
+        <figure class="shot" data-k="kitchen"><img src="img/kitchen-hood.jpg" alt="" loading="lazy"><img class="inset" src="img/salad-bar.jpg" alt="" loading="lazy"><figcaption>Stainless-steel kitchen exhaust hood and a refrigerated salad counter</figcaption></figure>
+      </div>
+      <div class="idx" id="idx">
+        <button type="button" data-k="refrigeration" aria-current="true">Refrigeration</button>
+        <button type="button" data-k="aircon">Air conditioning</button>
+        <button type="button" data-k="marine">Marine</button>
+        <button type="button" data-k="fabrication">Fabrication</button>
+        <button type="button" data-k="environment">Environment</button>
+        <button type="button" data-k="kitchen">Kitchen</button>
+      </div>
+    </div>
+
+    <div class="chapters">
+      <article class="ch" id="refrigeration" data-k="refrigeration">
+        <figure class="mimg"><img src="img/coldstore-interior.jpg" alt="Cold store with ceiling evaporators and galvanised storage racks" loading="lazy"><figcaption>Cold store with ceiling evaporators and storage racks</figcaption></figure>
+        <p class="kick">Industrial refrigeration</p>
+        <h3>Cold storage, chillers and freezers</h3>
+        <p class="txt">Walk-in chillers and freezers for hotel and hospital kitchens, PU-panel cold stores for potatoes, fish and meat, and fast freezing for processing lines. We size the plant, build the condensing units, insulate the rooms and commission the system.</p>
+        <ul class="incl"><li>Walk-in chillers and freezers</li><li>Commercial and industrial cold storage</li><li>Blast freezers and IQF</li><li>Freeze dryers and process cooling</li></ul>
+        <p class="proof"><b>5 × 2,000 MT</b><span>Cold stores for BADC at Gabtoli, Pakundia, Kashimpur, Thakurgaon and Bogra</span></p>
+      </article>
+
+      <article class="ch" id="aircon" data-k="aircon">
+        <figure class="mimg"><img src="img/chiller-blue-pipes.jpg" alt="Air-cooled water chiller connected to blue insulated chilled-water headers" loading="lazy"><figcaption>Air-cooled water chiller with insulated headers</figcaption></figure>
+        <p class="kick">Air conditioning</p>
+        <h3>Central AC, ducting and water chillers</h3>
+        <p class="txt">Central and industrial air conditioning for offices, factories, hospitals and auditoriums: air handling units, ducting fabricated to fit the building, and water, brine or glycol chillers for comfort and process cooling.</p>
+        <ul class="incl"><li>Central AC and ventilation</li><li>AHUs and custom ducting</li><li>Water, brine and glycol chillers</li><li>Industrial process cooling</li></ul>
+        <p class="proof"><b>100 RT</b><span>Custom-built central AC for Eurasia Food Processing, plus central HVAC for the Rema Tea head office complex</span></p>
+      </article>
+
+      <article class="ch" id="marine" data-k="marine">
+        <figure class="mimg"><img src="img/ship-titumir.jpg" alt="Blue and red passenger vessels on the slipway at a shipyard" loading="lazy"><figcaption>Passenger vessels at the shipyard</figcaption></figure>
+        <p class="kick">Marine RHVAC</p>
+        <h3>Air conditioning and refrigeration for ships</h3>
+        <p class="txt">Systems built for vibration, salt air and tight machine rooms: central HVAC for passenger vessels, marine refrigeration machine rooms and provision cold rooms, installed alongside the shipyard and serviced after delivery.</p>
+        <ul class="incl"><li>Central HVAC for passenger vessels</li><li>Marine refrigeration machine rooms</li><li>Provision chillers and freezers</li><li>Maintenance for naval and commercial fleets</li></ul>
+        <p class="proof"><b>100 RT</b><span>Central HVAC for the sea-going cruise ship Karnafully Express, Cox's Bazar to St. Martin</span></p>
+      </article>
+
+      <article class="ch" id="fabrication" data-k="fabrication">
+        <figure class="mimg"><img src="img/condunit-blue.jpg" alt="Condensing unit with a large fan, compressor and gauges on a blue steel frame" loading="lazy"><figcaption>Condensing unit on a custom frame</figcaption></figure>
+        <p class="kick">Engineering custom fabrication</p>
+        <h3>What the catalogue doesn't have, we build</h3>
+        <p class="txt">Our workshop builds condensing units on welded frames, control panels, steel structures and canopies, often in place of imported equipment.</p>
+        <ul class="incl"><li>Condensing units and refrigeration skids</li><li>Electrical control panels</li><li>Steel structures, toll plazas and booths</li><li>Generator sound canopies and overhead cranes</li></ul>
+        <p class="proof"><b>Toll plazas</b><span>Fabricated for the Mayor Hanif Flyover in Dhaka, and toll booths for the Padma Bridge plaza</span></p>
+      </article>
+
+      <article class="ch" id="environment" data-k="environment">
+        <figure class="mimg"><img src="img/processing-hall.jpg" alt="Clean food processing hall with stainless-steel conveyors and tanks" loading="lazy"><figcaption>Food processing hall</figcaption></figure>
+        <p class="kick">Environment control</p>
+        <h3>Controlled air for production, labs and storage</h3>
+        <p class="txt">Exhaust and fresh-air systems, dust control, and temperature and humidity control for processing halls, laboratories and seed and gene banks, where conditions can't drift.</p>
+        <ul class="incl"><li>Exhaust and fresh-air systems</li><li>Dust control</li><li>Temperature and humidity control</li><li>Labs, gene banks and clean areas</li></ul>
+        <p class="proof"><b>Gene bank</b><span>Environment-controlled storage for the Bangladesh Jute Research Institute, Dhaka</span></p>
+      </article>
+
+      <article class="ch" id="kitchen" data-k="kitchen">
+        <figure class="mimg"><img src="img/kitchen-hood.jpg" alt="Long stainless-steel kitchen exhaust hood with baffle filters being installed" loading="lazy"><figcaption>Stainless-steel kitchen exhaust hood</figcaption></figure>
+        <p class="kick">Kitchen solutions</p>
+        <h3>Hotel and commercial kitchens, end to end</h3>
+        <p class="txt">Kitchen layout, stainless-steel equipment, refrigerated counters, and the exhaust hoods and fresh-air systems that keep a busy kitchen safe and comfortable.</p>
+        <ul class="incl"><li>Restaurant and hotel kitchen design</li><li>Stainless-steel equipment and hoods</li><li>Refrigerated salad and display counters</li><li>Kitchen exhaust and fresh air</li></ul>
+        <p class="proof"><b>Sikder Resort</b><span>Kitchen exhaust and fresh-air system in Kuakata, and electric tilting pans for the Grameenphone kitchen</span></p>
+      </article>
+    </div>
+  </div>
 </div>
 </section>
 
-<section id="process" class="band">
+<section id="process" class="band proc">
 <style>
-.steps{list-style:none;margin:0;padding:0;display:grid;gap:30px;position:relative}
-.steps::before{content:"";position:absolute;left:22px;top:10px;bottom:10px;border-left:1.5px solid var(--sky);opacity:.45}
-.steps li{position:relative;padding-left:70px}
-.dot{position:absolute;left:0;top:0;width:45px;height:45px;border-radius:50%;border:1.5px solid var(--sky);background:var(--bg);display:grid;place-items:center;font-weight:500;color:var(--sky)}
-.steps li:last-child .dot{background:var(--pink);border-color:var(--pink);color:var(--bg)}
-.steps h3{padding-top:9px}.steps p{color:var(--soft)}
-@media(min-width:700px){.steps{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}.steps::before{left:22px;right:calc(25% - 40px);top:22px;bottom:auto;border-left:0;border-top:1.5px solid var(--sky)}.steps li{padding:66px 0 0}.steps h3{padding-top:0}}
+.proc{background:var(--ice)}
+.steps{display:grid;gap:28px;margin-top:clamp(32px,5vw,56px);position:relative}
+.steps::before{content:"";position:absolute;left:23px;top:12px;bottom:12px;border-left:3px solid var(--cu);border-radius:3px;opacity:.85}
+.steps li{position:relative;padding-left:76px}
+.steps .n{position:absolute;left:0;top:0;width:49px;height:49px;border-radius:50%;background:#fff;border:3px solid var(--cu);display:grid;place-items:center;font-weight:700;color:var(--cu)}
+.steps h3{font-size:21px;padding-top:10px;margin-bottom:6px}
+.steps p{color:var(--muted);font-size:16px}
+.after{margin-top:clamp(32px,4vw,48px);padding:22px 24px;background:#fff;border-radius:6px;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline}
+.after b{font-size:19px}
+.after span{color:var(--muted)}
+@media(min-width:900px){.steps{grid-template-columns:repeat(5,minmax(0,1fr));gap:24px}.steps::before{left:24px;right:calc(20% - 24px);top:23px;bottom:auto;border-left:0;border-top:3px solid var(--cu)}.steps li{padding:76px 0 0}.steps h3{padding-top:0}}
 </style>
-<div class="wrap axis">
-  <div>
-    <h2>How a project runs</h2>
-    <p class="intro">One engineer stays with your project from the first call to final sign-off.</p>
-  </div>
+<div class="wrap">
+  <h2>Turnkey, from drawing to handover</h2>
+  <p class="lead">One contract covers the whole job, so nothing falls between a designer, a supplier and an installer.</p>
   <ol class="steps">
-    <li><span class="dot">1</span><h3>Brief</h3><p>We talk through what you need, the site, the timeline and the budget.</p></li>
-    <li><span class="dot">2</span><h3>Site visit</h3><p>An engineer visits, measures and records the existing conditions.</p></li>
-    <li><span class="dot">3</span><h3>Design</h3><p>Calculations, drawings and specifications for permit and tender.</p></li>
-    <li><span class="dot">4</span><h3>Handover</h3><p>Site visits and answers for the builder until the work is signed off.</p></li>
+    <li><span class="n">1</span><h3>Design</h3><p>Site survey, load calculation and a system sized for your product, building or vessel.</p></li>
+    <li><span class="n">2</span><h3>Custom manufacturing</h3><p>Condensing units, panels, ducting and steelwork built in our own workshop.</p></li>
+    <li><span class="n">3</span><h3>Testing</h3><p>Pressure, leak and electrical tests before anything is charged or energised.</p></li>
+    <li><span class="n">4</span><h3>Commissioning</h3><p>Start-up, controls set and temperatures proven against the design.</p></li>
+    <li><span class="n">5</span><h3>Test run and training</h3><p>A supervised test run and hands-on training for your operators.</p></li>
   </ol>
+  <p class="after"><b>After handover</b><span>Annual maintenance contracts, repairs and spare parts for the systems we build and for existing plants.</span></p>
 </div>
 </section>
 
-<section id="contact" class="band contact">
+<section id="projects" class="band rec">
 <style>
-.contact{background:var(--bg2)}
-.cbox{border-top:1px solid var(--line);padding-top:22px}
-.lbl{font-size:14px;color:var(--soft)}
-.mail{font-size:clamp(30px,4.6vw,52px);font-weight:300;line-height:1.1;margin:6px 0 20px;overflow-wrap:anywhere}
-.mail a{color:var(--pink);text-decoration-thickness:1px;text-underline-offset:6px}
-.crow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
-#copied{font-size:15px;color:var(--soft)}
-.facts{display:grid;gap:18px 32px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));margin:34px 0 0}
-.facts div{border-top:1px solid var(--line);padding-top:12px}
-.facts dt{font-size:14px;color:var(--soft)}.facts dd{margin:2px 0 0;font-size:18px}.facts a{text-decoration:none}
+.rec{background:var(--deep);color:#fff}
+.rec .lead{color:var(--sod)}
+.figs{display:grid;gap:0 40px;margin-top:clamp(32px,5vw,56px);grid-template-columns:minmax(0,1fr)}
+.figs li{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;padding:22px 0;border-top:1px solid var(--lined)}
+.figs b{font-size:clamp(30px,3.2vw,40px);font-weight:700;font-stretch:110%;line-height:1;color:#fff}
+.figs b small{font-size:.5em;font-weight:500;color:var(--cu2)}
+.figs span{color:var(--sod);font-size:16px}
+.figs em{font-style:normal;color:#fff;font-weight:600}
+@media(min-width:760px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1100px){.figs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.also{margin-top:clamp(36px,5vw,56px)}
+.also h3{font-size:22px;margin-bottom:16px}
+.also ul{columns:1;column-gap:40px;color:var(--sod);font-size:16px}
+.also li{break-inside:avoid;padding:9px 0;border-top:1px solid var(--lined)}
+.also li em{font-style:normal;color:#fff}
+@media(min-width:760px){.also ul{columns:2}}
 </style>
-<div class="wrap axis">
+<div class="wrap">
+  <h2>Project record</h2>
+  <p class="lead">A selection of the systems we have designed, built and commissioned.</p>
+  <ul class="figs">
+    <li><b>5 × 2,000 <small>MT</small></b><span><em>Cold storage</em> for BADC at Gabtoli, Pakundia, Kashimpur, Thakurgaon and Bogra</span></li>
+    <li><b>100 <small>RT</small></b><span><em>Central HVAC</em> for the passenger cruise ship Karnafully Express, Karnafully Ship Builders</span></li>
+    <li><b>100 <small>RT</small></b><span><em>Central AC</em> custom-built for Eurasia Food Processing</span></li>
+    <li><b>500 <small>kg/hr</small></b><span><em>IQF</em> installed and commissioned in a food processing plant</span></li>
+    <li><b>400 <small>MT</small></b><span><em>PU-panel cold storage</em> for Virgo Fish &amp; Agro Processing</span></li>
+    <li><b>300 <small>MT</small></b><span><em>PU-panel cold storage</em> for Eurasia Food Processing</span></li>
+  </ul>
+  <div class="also">
+    <h3>Also delivered</h3>
+    <ul>
+      <li><em>Toll plaza fabrication</em>, Mayor Hanif Flyover, Dhaka</li>
+      <li><em>Toll booths</em>, Padma Bridge plaza</li>
+      <li><em>Automatic water heater system</em>, Ruppur Nuclear Power Plant, sub-contract</li>
+      <li><em>Water chiller system</em>, Noor Check plant, Rajendrapur, Gazipur</li>
+      <li><em>Central HVAC</em>, Rema Tea head office complex, Santinagar, Dhaka</li>
+      <li><em>Specialised potato cold storage</em>, Bombay Sweets, Debiganj, Dinajpur</li>
+      <li><em>50 MT cold storage</em>, Bangle Meat, Shathia, Pabna</li>
+      <li><em>Blast freezers and freezers</em>, Noakhali Gold Foods</li>
+      <li><em>Walk-in chillers and freezers</em>, Pan Pacific Sonargaon, Square, Apollo and United hospitals, Grameenphone and others</li>
+      <li><em>Kitchen exhaust and fresh air</em>, Sikder Resort, Kuakata</li>
+    </ul>
+  </div>
+</div>
+</section>
+
+<section class="band gal" aria-labelledby="gal-h">
+<style>
+.gal-grid{display:grid;gap:14px;margin-top:clamp(28px,4vw,44px);grid-template-columns:repeat(2,minmax(0,1fr))}
+.gal-grid figure{margin:0}
+.gal-grid img{width:100%;object-fit:cover;border-radius:6px;aspect-ratio:4/3}
+.gal-grid figcaption{margin-top:8px;font-size:14px;color:var(--muted);line-height:1.4}
+.gal-grid .wide{grid-column:span 2}
+.gal-grid .wide img{aspect-ratio:2/1}
+@media(min-width:900px){.gal-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.gal-grid .tall{grid-row:span 2;display:flex;flex-direction:column}.gal-grid .tall img{aspect-ratio:auto;flex:1;min-height:0}}
+</style>
+<div class="wrap">
+  <h2 id="gal-h">From our sites</h2>
+  <div class="gal-grid">
+    <figure class="wide"><img src="img/hero-chiller-plant.jpg" alt="Bank of air-cooled chillers with pumps and large insulated chilled-water pipes" loading="lazy"><figcaption>Chiller plant with pumps and insulated chilled-water mains</figcaption></figure>
+    <figure class="tall"><img src="img/condunits-green.jpg" alt="Two green condensing units with four fans each and black scroll compressors" loading="lazy"><figcaption>Twin condensing units with scroll compressors</figcaption></figure>
+    <figure><img src="img/toll-plaza.jpg" alt="Toll plaza canopy with white arches over traffic lanes" loading="lazy"><figcaption>Toll plaza, Mayor Hanif Flyover, Dhaka</figcaption></figure>
+    <figure><img src="img/unit-coolers.jpg" alt="Two white unit coolers with fans and copper coils" loading="lazy"><figcaption>Unit coolers ready for installation</figcaption></figure>
+    <figure><img src="img/coldroom-exterior.jpg" alt="White PU-panel cold room with a stainless-steel door" loading="lazy"><figcaption>PU-panel cold room</figcaption></figure>
+    <figure><img src="img/chiller-shed.jpg" alt="Air-cooled chiller and pumps under a red roofed shed" loading="lazy"><figcaption>Chiller and pumps under a service shed</figcaption></figure>
+    <figure><img src="img/condunit-green-top.jpg" alt="Semi-hermetic condensing unit with pressure gauges seen from above" loading="lazy"><figcaption>Semi-hermetic condensing unit</figcaption></figure>
+    <figure><img src="img/walkin-doors.jpg" alt="Row of walk-in chiller and freezer doors in a hotel kitchen corridor" loading="lazy"><figcaption>Walk-in chillers and freezers</figcaption></figure>
+    <figure><img src="img/commercial-kitchen.jpg" alt="Stainless-steel commercial kitchen line under a long exhaust hood" loading="lazy"><figcaption>Commercial kitchen line</figcaption></figure>
+  </div>
+</div>
+</section>
+
+<section id="clients" class="band cli">
+<style>
+.cli{background:var(--ice)}
+.sect{display:grid;gap:28px 40px;margin-top:clamp(32px,5vw,52px);grid-template-columns:minmax(0,1fr)}
+.sect h3{font-size:19px;padding-bottom:10px;border-bottom:2px solid var(--deep);margin-bottom:10px}
+.sect li{padding:6px 0;font-size:16px;border-bottom:1px solid var(--line)}
+@media(min-width:640px){.sect{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1000px){.sect{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.brands{margin-top:clamp(36px,5vw,56px);display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
+.brands p{color:var(--muted);margin-right:6px}
+.brands span{padding:8px 14px;background:#fff;border-radius:4px;font-weight:600;font-stretch:110%}
+</style>
+<div class="wrap">
+  <h2>Trusted across Bangladesh</h2>
+  <p class="lead">More than 60 clients have relied on us for new systems, upgrades and maintenance. Some of them:</p>
+  <div class="sect">
+    <div><h3>Hotels and hospitality</h3><ul><li>Pan Pacific Sonargaon Hotel</li><li>Sundarban Hotel</li><li>AWT Torongo Hotel, Cox's Bazar</li><li>Sikder Resort, Kuakata</li><li>Dhaka Boat Club</li><li>BBQ Hotel</li></ul></div>
+    <div><h3>Health and pharmaceuticals</h3><ul><li>Square Hospitals</li><li>Apollo Hospitals</li><li>United Hospital</li><li>Bangladesh Specialized Hospital</li><li>Popular Pharmaceuticals</li><li>Beximco Pharmatek Chemical</li><li>Libra Infusions</li><li>Global Medical Engineering</li></ul></div>
+    <div><h3>Food, beverage and agro</h3><ul><li>Akij Food &amp; Beverage</li><li>Eurasia Food Processing (BD)</li><li>BRAC Broiler Processing</li><li>Kazi Farms and Hatchery</li><li>CP Bangladesh</li><li>Golden Harvest</li><li>Coopers Food Industries</li><li>Mimi Chocolate Industries</li><li>Bombay Sweets</li><li>Shapla Food Industries</li><li>Syngenta Bangladesh</li><li>Rema Tea Company</li></ul></div>
+    <div><h3>Government and research</h3><ul><li>Bangladesh Agricultural Development Corporation</li><li>Bangladesh Agricultural Research Institute</li><li>Bangladesh Jute Research Institute</li><li>Atomic Energy Research Establishment</li><li>Bangladesh Television, Dhaka and Natore</li><li>Bangladesh Machine Tools</li><li>Bangladesh Navy, sub-contract</li></ul></div>
+    <div><h3>Industry and corporate</h3><ul><li>Grameenphone</li><li>United Group</li><li>Orion Group</li><li>Abdul Monem Limited</li><li>Sikder Group</li><li>Karnaphuly Ship Builders</li><li>Karnafully Rayon &amp; Chemicals</li><li>Dynamic Textile Industries</li><li>Confidence Battery</li><li>Manha Data Center</li></ul></div>
+    <div><h3>Seafood, meat and processing</h3><ul><li>Virgo Fish &amp; Agro Processing</li><li>Conception Sea Foods, Cox's Bazar</li><li>Noakhali Gold Foods</li><li>Bangle Meat Processing</li><li>Direct Fresh</li><li>Ashik Food Products, Sylhet</li><li>Global Beverage Industries</li></ul></div>
+  </div>
+  <div class="brands"><p>We install and service equipment from</p><span>Bitzer</span><span>Bock</span><span>Danfoss</span><span>Alco Controls</span><span>Roller</span><span>Frimetal</span></div>
+</div>
+</section>
+
+<section id="about" class="band abt">
+<style>
+.abt-grid{display:grid;gap:40px 56px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.abt-grid{grid-template-columns:minmax(0,6fr) minmax(0,6fr);align-items:start}}
+.abt p.body{color:var(--muted);margin-top:16px;max-width:60ch}
+.tl{margin-top:30px;display:grid;gap:0}
+.tl li{display:grid;grid-template-columns:76px minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.tl b{font-size:22px;font-weight:700;font-stretch:110%;color:var(--cu)}
+.tl span{font-size:16px}
+.ph img{width:100%;border-radius:6px;aspect-ratio:3/2;object-fit:cover}
+.ph figcaption{margin-top:8px;font-size:14px;color:var(--muted)}
+.ph{margin:0}
+.recog{display:grid;gap:22px 40px;margin-top:clamp(40px,6vw,72px);padding:clamp(22px,3vw,36px);background:var(--deep);color:#fff;border-radius:8px;grid-template-columns:minmax(0,1fr)}
+.recog img{width:100%;max-width:300px;border-radius:6px;aspect-ratio:3/4;object-fit:cover}
+.recog h3{font-size:clamp(22px,2.2vw,28px)}
+.recog p{color:var(--sod);margin-top:12px;max-width:58ch}
+.trade{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.trade span{padding:7px 12px;border:1px solid var(--lined);border-radius:4px;font-size:15px;color:#fff}
+@media(min-width:760px){.recog{grid-template-columns:minmax(0,260px) minmax(0,1fr);align-items:center}}
+</style>
+<div class="wrap">
+  <div class="abt-grid">
+    <div>
+      <h2>Four decades of engineering in Bangladesh</h2>
+      <p class="body">Rassco began in 1983 as Rassco Engineering Works, a partnership engineering firm, and became Rassco Engineering Limited in 1999. Today we deliver complete refrigeration, air conditioning, fabrication, environment and kitchen solutions, and many of our clients come back to us for their next project.</p>
+      <p class="body">We take pride in import-substitute solutions: equipment and structures built here that would otherwise be shipped in.</p>
+      <ol class="tl">
+        <li><b>1983</b><span>Rassco Engineering Works founded as a partnership firm</span></li>
+        <li><b>1999</b><span>Incorporated as Rassco Engineering Limited</span></li>
+        <li><b>2026</b><span>Our team serves as session judges at the 51st International Convention on Quality Control Circles, Dhaka</span></li>
+      </ol>
+    </div>
+    <figure class="ph"><img src="img/team.jpg" alt="Three Rassco technicians in branded caps and polo shirts" loading="lazy"><figcaption>Rassco field technicians</figcaption></figure>
+  </div>
+
+  <div class="recog">
+    <img src="img/award.jpg" alt="Two Rassco representatives holding awards in front of the 51st ICQCC-2026 Dhaka backdrop" loading="lazy">
+    <div>
+      <h3>Recognised for quality</h3>
+      <p>Two members of the Rassco team were honoured as session judges at the 51st International Convention on Quality Control Circles (ICQCC-2026), held in Dhaka on 18 to 20 November 2026 and organised by the Bangladesh Society for Total Quality Management.</p>
+      <div class="trade"><span>Local tenders</span><span>International tenders</span><span>Turnkey projects</span><span>Sub-contracts</span><span>Special assignments</span></div>
+    </div>
+  </div>
+</div>
+</section>
+
+<section id="contact" class="band con">
+<style>
+.con{background:var(--deep2);color:#fff}
+.con-grid{display:grid;gap:40px 64px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.con-grid{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}
+.con .lead{color:var(--sod)}
+.det{margin-top:30px;display:grid;gap:0}
+.det li{padding:16px 0;border-top:1px solid var(--lined)}
+.det small{display:block;font-size:14px;color:var(--sod);margin-bottom:2px}
+.det a,.det span{font-size:18px;text-decoration:none;overflow-wrap:anywhere}
+.det a:hover{text-decoration:underline}
+form{display:grid;gap:16px;background:#fff;color:var(--ink);padding:clamp(20px,3vw,36px);border-radius:8px;grid-template-columns:minmax(0,1fr)}
+form h3{font-size:24px}
+label{display:grid;gap:6px;font-size:15px;font-weight:600}
+input,select,textarea{width:100%;min-height:48px;padding:10px 12px;border:1.5px solid var(--line);border-radius:4px;font-family:inherit;font-size:16px;line-height:1.4;color:var(--ink);background:#fff}
+textarea{min-height:120px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:3px solid rgba(29,111,224,.35);border-color:var(--blue)}
+.two{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:600px){.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#fmsg{font-size:15px;color:var(--muted)}
+.visits{margin-top:clamp(40px,6vw,64px);padding-top:28px;border-top:1px solid var(--lined);display:flex;flex-wrap:wrap;gap:12px 32px;align-items:center}
+.visits p{color:var(--sod);font-size:15px}
+.visits img{max-width:100%;height:auto;width:auto}
+.visits .vfall{display:none}.visits.off a{display:none}.visits.off .vfall{display:block}
+</style>
+<div class="wrap con-grid">
   <div>
-    <h2>Contact</h2>
-    <p class="intro">Tell us about the site, the timeline and what you need. We reply within one working day.</p>
+    <h2>Tell us about your project</h2>
+    <p class="lead">A site visit is the fastest way to a firm proposal. Call us, or send the form and we'll get back to you.</p>
+    <ul class="det">
+      <li><small>Phone</small><a href="tel:+8801713065755">+880 1713-065755</a><br><a href="tel:+8801973065755">+880 1973-065755</a></li>
+      <li><small>Email</small><a href="mailto:talukdermsi@yahoo.com">talukdermsi@yahoo.com</a></li>
+      <li><small>Office</small><span>Plot 48, Road 01, Block D, Section 12, Pallabi, Dhaka-1216, Bangladesh</span></li>
+      <li><small>Facebook</small><a href="https://www.facebook.com/rasscobd">facebook.com/rasscobd</a></li>
+    </ul>
   </div>
-  <div class="cbox">
-    <p class="lbl">Email</p>
-    <p class="mail"><a href="mailto:info@rasscoeng.com">info@rasscoeng.com</a></p>
-    <div class="crow"><button class="btn" id="copy" type="button">Copy email address</button><span id="copied" role="status"></span></div>
-    <dl class="facts">
-      <div><dt>Phone</dt><dd><a href="tel:+15550142290">+1 (555) 014-2290</a></dd></div>
-      <div><dt>Hours</dt><dd>Monday to Friday, 8:00 to 17:00</dd></div>
-      <div><dt>Website</dt><dd>rasscoeng.com</dd></div>
-    </dl>
-  </div>
+  <form id="enq" novalidate>
+    <h3>Request a site visit</h3>
+    <div class="two">
+      <label for="f-name">Your name<input id="f-name" name="name" autocomplete="name" required></label>
+      <label for="f-org">Company<input id="f-org" name="organisation" autocomplete="organization"></label>
+    </div>
+    <div class="two">
+      <label for="f-phone">Phone<input id="f-phone" name="phone" type="tel" autocomplete="tel" required></label>
+      <label for="f-svc">Service<select id="f-svc" name="service"><option>Refrigeration and cold storage</option><option>Air conditioning and chillers</option><option>Marine RHVAC</option><option>Custom fabrication</option><option>Environment control</option><option>Kitchen solutions</option><option>Maintenance or AMC</option></select></label>
+    </div>
+    <label for="f-msg">About the project<textarea id="f-msg" name="message" placeholder="Location, size, products to be stored or rooms to be cooled, timeline"></textarea></label>
+    <button class="btn cu" type="submit">Write the email</button>
+    <p id="fmsg" role="status">This opens your email app with your details filled in, addressed to talukdermsi@yahoo.com.</p>
+  </form>
+</div>
+<div class="wrap visits">
+  <p>Visitors to rasscoeng.com, by country</p>
+  <a href="https://s05.flagcounter.com/more/IXp"><img src="https://s05.flagcounter.com/count2/IXp/bg_0F2E52/txt_FFFFFF/border_0F2E52/columns_5/maxflags_10/viewers_0/labels_1/pageviews_1/flags_0/percent_0/" alt="Visitor counter showing total visitors and the top countries" width="400" height="160" loading="lazy" onerror="this.closest('.visits').classList.add('off')"></a>
+  <p class="vfall">The live visitor counter appears here on rasscoeng.com.</p>
 </div>
 </section>
 
-<footer class="band foot">
+<footer class="foot">
 <style>
-.foot{background:var(--deep);padding-block:28px}
-.fgrid{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px}
-.fgrid p{color:var(--soft);font-size:15px}
+.foot{background:var(--deeper);color:var(--sod);padding:32px max(5vw,16px)}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;align-items:center;font-size:15px}
+.fl{display:flex;align-items:center;gap:12px}.fl img{width:92px;height:auto}
+.foot nav{display:flex;flex-wrap:wrap;gap:0 6px}
+.foot nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 8px;text-decoration:none}
+.foot nav a:hover{color:#fff}
 </style>
-<div class="wrap fgrid">
-  <a class="brand" href="#top" aria-label="RASSCO Engineering, back to top">
-    <svg width="26" height="22" viewBox="0 0 30 26" fill="none" stroke="#8fd3ff" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M2 24 15 2l13 22Z M8.5 13h13 M15 2v22 M8.5 13 15 24l6.5-11"/></svg>
-    RASSCO <span>Engineering</span>
-  </a>
-  <p>© 2026 RASSCO Engineering</p>
-  <div class="links"><a href="#services">Services</a><a href="#process">How we work</a><a href="#contact">Contact</a></div>
+<div class="wrap">
+  <p class="fl"><img src="img/rassco-logo.svg" alt="RASSCO" width="92" height="18"><span>Engineering Limited, © 2026</span></p>
+  <nav aria-label="Footer"><a href="#services">Services</a><a href="#projects">Projects</a><a href="#clients">Clients</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
 </div>
 </footer>
 
 <script>
 {
-  const btn = document.getElementById('copy');
-  const msg = document.getElementById('copied');
-  btn.addEventListener('click', async () => {
-    try {
-      await navigator.clipboard.writeText('info@rasscoeng.com');
-      msg.textContent = 'Copied';
-    } catch (e) {
-      msg.textContent = 'Copying is blocked here. Select the address above instead.';
+  // mobile menu
+  const top = document.querySelector('.top');
+  const tog = document.getElementById('mtog');
+  tog.addEventListener('click', () => {
+    const open = top.classList.toggle('open');
+    tog.setAttribute('aria-expanded', open);
+  });
+  document.querySelectorAll('#menu a').forEach(a => a.addEventListener('click', () => {
+    top.classList.remove('open'); tog.setAttribute('aria-expanded', 'false');
+  }));
+
+  // scrollytelling: pin the photo panel and switch it with the chapter in view
+  const shots = [...document.querySelectorAll('.shot')];
+  const btns = [...document.querySelectorAll('#idx button')];
+  const show = k => {
+    shots.forEach(s => s.classList.toggle('on', s.dataset.k === k));
+    btns.forEach(b => b.setAttribute('aria-current', b.dataset.k === k));
+  };
+  const chapterObs = new IntersectionObserver(es => {
+    es.forEach(e => { if (e.isIntersecting) show(e.target.dataset.k); });
+  }, { rootMargin: '-45% 0px -45% 0px' });
+  document.querySelectorAll('.ch').forEach(c => chapterObs.observe(c));
+  btns.forEach(b => b.addEventListener('click', () => {
+    document.getElementById(b.dataset.k).scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+  }));
+
+  // enquiry form: compose an email (the site has no server)
+  const form = document.getElementById('enq');
+  const msg = document.getElementById('fmsg');
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const v = id => document.getElementById(id).value.trim();
+    if (!v('f-name') || !v('f-phone')) {
+      msg.textContent = 'Please add your name and phone number.';
+      (v('f-name') ? document.getElementById('f-phone') : document.getElementById('f-name')).focus();
+      return;
     }
+    const body = `Name: ${v('f-name')}\nCompany: ${v('f-org')}\nPhone: ${v('f-phone')}\nService: ${v('f-svc')}\n\n${v('f-msg')}`;
+    const href = 'mailto:talukdermsi@yahoo.com?subject=' + encodeURIComponent('Site visit request: ' + v('f-svc')) + '&body=' + encodeURIComponent(body);
+    msg.textContent = 'Your email app should open with the message ready to send. If it doesn\u2019t, email talukdermsi@yahoo.com or call +880 1713-065755.';
+    try { window.location.href = href; } catch (err) {}
   });
 }
 </script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
