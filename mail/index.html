@@ -12,13 +12,14 @@
 <meta name="theme-color" content="#071a30">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Saira:wdth,wght@75..125,500..800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--deep:#0b2340;--deep2:#0f2e52;--deeper:#071a30;--ink:#0d1b2a;--muted:#46586a;--sod:#bcd0e3;--sky:#36c3f7;--azure:#0071bc;--line:#d3e0ea;--ice:#eaf3f9}
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;min-height:100vh;display:flex;flex-direction:column;font:17px/1.6 "Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--deeper)}
-h1,h2{font-family:"Saira","Barlow",system-ui,sans-serif;font-stretch:104%;margin:0;line-height:1.1;letter-spacing:-.01em}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;font:17px/1.6 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--deeper)}
+h1,h2,.opt .btn{font-family:"Rajdhani","IBM Plex Sans",system-ui,sans-serif}
+h1,h2{margin:0;line-height:1.05}
 p,ul{margin:0}
 ul{padding:0;list-style:none}
 a{color:inherit}
@@ -39,7 +40,7 @@ main{flex:1;padding:clamp(40px,8vw,96px) max(5vw,16px);background:
 .grid{max-width:1100px;margin:0 auto;display:grid;gap:clamp(32px,5vw,64px);align-items:start}
 @media (min-width:900px){.grid{grid-template-columns:1fr 1.15fr}}
 .intro{color:#fff}
-.intro h1{font-size:clamp(38px,5.4vw,60px)}
+.intro h1{font-size:clamp(46px,6.4vw,70px)}
 .intro p{margin-top:18px;color:var(--sod);max-width:34ch;font-size:18px}
 .intro .addr{margin-top:28px;display:grid;gap:8px}
 .intro .addr li{display:flex;gap:10px;align-items:baseline;font-size:16px}
@@ -50,9 +51,9 @@ main{flex:1;padding:clamp(40px,8vw,96px) max(5vw,16px);background:
 .go{display:grid;gap:14px}
 .opt{display:grid;grid-template-columns:1fr auto;gap:6px 18px;align-items:center;padding:20px;border:1px solid var(--line);border-radius:6px;text-decoration:none;transition:border-color .15s,background-color .15s}
 .opt:hover{border-color:var(--azure);background:#f6fafd}
-.opt h2{font-size:22px;grid-column:1}
+.opt h2{font-size:26px;grid-column:1}
 .opt p{grid-column:1;color:var(--muted);font-size:15px}
-.opt .btn{grid-column:2;grid-row:1/span 2;display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:4px;font-weight:600;font-size:16px;white-space:nowrap}
+.opt .btn{grid-column:2;grid-row:1/span 2;display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:4px;font-weight:700;font-size:19px;white-space:nowrap}
 .opt.main .btn{background:var(--sky);color:var(--deeper);box-shadow:0 10px 24px -12px rgba(54,195,247,.8)}
 .opt.main:hover .btn{background:#6fd6fb}
 .opt.admin .btn{border:1.5px solid var(--deep2);color:var(--deep2)}
@@ -60,7 +61,7 @@ main{flex:1;padding:clamp(40px,8vw,96px) max(5vw,16px);background:
 
 .more{margin-top:28px;display:grid;gap:22px;border-top:1px solid var(--line);padding-top:24px}
 @media (min-width:640px){.more{grid-template-columns:1fr 1fr}}
-.more h2{font-size:17px;margin-bottom:6px}
+.more h2{font-size:20px;margin-bottom:6px}
 .more p,.more li{color:var(--muted);font-size:15px}
 .more a{color:var(--azure);font-weight:600;text-underline-offset:3px}
 .more ul{display:flex;flex-wrap:wrap;gap:4px 18px}
