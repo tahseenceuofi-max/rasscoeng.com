@@ -706,24 +706,36 @@ input:focus,select:focus,textarea:focus{outline:3px solid rgba(29,111,224,.35);b
     }
     if (v('f-hp')) return;                       // spam trap
     sendBtn.disabled = true; sendBtn.textContent = 'Sending\u2026'; say('Sending your enquiry\u2026');
+    // The form service delivers the email at once but can take up to a minute to confirm.
+    // A request still open after a few seconds has reached it, so thank the visitor then,
+    // and only change the message if the service later reports a failure.
+    const ids = ['f-name', 'f-org', 'f-phone', 'f-svc', 'f-msg'];
+    const kept = Object.fromEntries(ids.map(id => [id, document.getElementById(id).value]));
+    const done = () => { sendBtn.disabled = false; sendBtn.textContent = 'Send enquiry'; };
+    const thank = () => { form.reset(); done(); say('Thank you. Your enquiry has been sent to info@rasscoeng.com and we will get back to you soon.', 'ok'); };
+    const fail = () => {
+      ids.forEach(id => { document.getElementById(id).value = kept[id]; }); done();
+      say('Sorry, your enquiry could not be sent just now. Please call +880 1713-065755 or email info@rasscoeng.com.', 'err');
+    };
+    let thanked = false;
+    const early = setTimeout(() => { thanked = true; thank(); }, 5000);
     try {
       const r = await fetch('https://formsubmit.co/ajax/info@rasscoeng.com', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({
-          _subject: 'Website enquiry: ' + v('f-svc') + ' from ' + v('f-name'),
+          _subject: 'Website enquiry: ' + kept['f-svc'] + ' from ' + kept['f-name'].trim(),
           _template: 'table', _captcha: 'false',
-          Name: v('f-name'), Company: v('f-org'), Phone: v('f-phone'), Service: v('f-svc'), Message: v('f-msg')
+          Name: kept['f-name'].trim(), Company: kept['f-org'].trim(), Phone: kept['f-phone'].trim(), Service: kept['f-svc'], Message: kept['f-msg'].trim()
         })
       });
       const data = await r.json().catch(() => ({}));
-      if (r.ok && String(data.success) === 'true') {
-        form.reset();
-        say('Thank you. Your enquiry has been sent to info@rasscoeng.com and we will get back to you soon.', 'ok');
-      } else { throw new Error(data.message || r.status); }
+      clearTimeout(early);
+      if (r.ok && String(data.success) === 'true') { if (!thanked) thank(); }
+      else fail();
     } catch (err) {
-      say('Sorry, your enquiry could not be sent just now. Please call +880 1713-065755 or email info@rasscoeng.com.', 'err');
-    } finally { sendBtn.disabled = false; sendBtn.textContent = 'Send enquiry'; }
+      clearTimeout(early); fail();
+    }
   });
 }
 </script>
