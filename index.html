@@ -11,13 +11,14 @@
 <meta name="theme-color" content="#071a30">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Saira:wdth,wght@75..125,500..800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--deep:#0b2340;--deep2:#0f2e52;--deeper:#071a30;--blue:#1d6fe0;--ice:#eaf3f9;--ink:#0d1b2a;--muted:#46586a;--sod:#bcd0e3;--cu:#c0652a;--cu2:#36c3f7;--line:#d3e0ea;--lined:rgba(170,210,240,.2)}
+:root{color-scheme:light;--deep:#0b2340;--deep2:#0f2e52;--deeper:#071a30;--blue:#1d6fe0;--ice:#eaf3f9;--ink:#0d1b2a;--muted:#46586a;--sod:#bcd0e3;--cu:#0071bc;--cu2:#36c3f7;--line:#d3e0ea;--lined:rgba(170,210,240,.2)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 "Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
-h1,h2,h3{margin:0;line-height:1.05;font-stretch:112%;letter-spacing:-.01em}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 "Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3,.stats b,.proof b,.figs b,.tl b,.steps .n,.recog h3{font-family:"Saira","Barlow",system-ui,sans-serif;font-stretch:104%}
+h1,h2,h3{margin:0;line-height:1.05;letter-spacing:-.01em}
 h1{font-size:clamp(38px,5.4vw,58px);font-weight:700}
 h2{font-size:clamp(32px,4vw,48px);font-weight:700}
 h3{font-size:clamp(24px,2.4vw,30px);font-weight:700;line-height:1.12}
@@ -26,7 +27,8 @@ p{margin:0}a{color:inherit}img{display:block;max-width:100%}ul,ol{margin:0;paddi
 .wrap{max-width:1240px;margin-inline:auto}
 .lead{font-size:clamp(17px,1.5vw,19px);color:var(--muted);max-width:60ch;margin-top:16px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:4px;border:1.5px solid currentColor;background:none;color:inherit;font-family:inherit;font-weight:600;font-size:16px;line-height:1;text-decoration:none;cursor:pointer}
-.btn.cu{background:var(--cu);border-color:var(--cu);color:#fff}
+.btn.cu{background:var(--cu2);border-color:var(--cu2);color:var(--deeper);box-shadow:0 10px 24px -12px rgba(54,195,247,.8)}
+.btn.cu:hover{background:#6fd6fb;border-color:#6fd6fb}
 .slider{position:relative;height:100%}
 .track{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
 .track::-webkit-scrollbar{display:none}
@@ -105,14 +107,14 @@ p{margin:0}a{color:inherit}img{display:block;max-width:100%}ul,ol{margin:0;paddi
 .stats ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));background:var(--deep2);color:#fff;border-radius:6px;overflow:hidden;box-shadow:0 24px 48px -24px rgba(7,26,48,.6)}
 .stats li{padding:26px clamp(16px,2.4vw,32px);border-top:1px solid var(--lined);border-left:1px solid var(--lined)}
 .stats li:nth-child(-n+2){border-top:0}.stats li:nth-child(odd){border-left:0}
-.stats b{display:block;font-size:clamp(30px,3.4vw,42px);font-weight:700;font-stretch:110%;line-height:1}
+.stats b{display:block;font-size:clamp(30px,3.4vw,42px);font-weight:700;font-stretch:104%;line-height:1}
 .stats span{display:block;margin-top:10px;font-size:15px;color:var(--sod);line-height:1.4}
 @media(min-width:860px){.stats ul{grid-template-columns:repeat(4,minmax(0,1fr))}.stats li{border-top:0!important;border-left:1px solid var(--lined)!important}.stats li:first-child{border-left:0!important}}
 </style>
 <ul class="wrap">
   <li><b>1983</b><span>Founded as Rassco Engineering Works, incorporated in 1999</span></li>
   <li><b>10,000 MT</b><span>Cold storage built for BADC, five stores of 2,000 MT</span></li>
-  <li><b>100 RT</b><span>Central AC built for a sea-going passenger cruise ship</span></li>
+  <li><b>7 × 100 TR</b><span>Central HVAC for the sea-going passenger cruise ship Karnafully Express</span></li>
   <li><b>60+</b><span>Clients in hospitality, health, food, industry and government</span></li>
 </ul>
 </section>
@@ -139,7 +141,7 @@ p{margin:0}a{color:inherit}img{display:block;max-width:100%}ul,ol{margin:0;paddi
 .incl li{position:relative;padding-left:22px}
 .incl li::before{content:"";position:absolute;left:0;top:.55em;width:9px;height:9px;border:2px solid var(--blue);border-radius:50%}
 .proof{display:grid;gap:4px;margin-top:26px;padding-top:18px;border-top:1px solid var(--line)}
-.proof b{font-size:clamp(26px,2.6vw,34px);font-weight:700;font-stretch:110%;color:var(--cu);line-height:1.05}
+.proof b{font-size:clamp(26px,2.6vw,34px);font-weight:700;font-stretch:104%;color:var(--cu);line-height:1.05}
 .proof span{color:var(--ink);font-size:16px}
 @media(min-width:560px){.incl{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:900px){
@@ -174,7 +176,7 @@ p{margin:0}a{color:inherit}img{display:block;max-width:100%}ul,ol{margin:0;paddi
         <div class="shot" data-k="fabrication">
         <div class="slider">
           <div class="track" tabindex="0" aria-label="Fabrication photos, use arrow keys to browse">
-            <figure class="sl"><img src="img/toll-plaza-rfid.jpg" alt="Toll plaza with white steel arches, booths and RFID lanes" loading="lazy"><figcaption class="cap">Toll plaza fabricated by Rassco, Mayor Hanif Flyover, Dhaka</figcaption></figure>
+            <figure class="sl"><img src="img/toll-plaza-mhf.jpg" alt="Toll plaza with white steel arches over the booths and lanes" loading="lazy"><figcaption class="cap">Toll plaza fabricated by Rassco, Mayor Hanif Flyover, Dhaka</figcaption></figure>
             <figure class="sl"><img src="img/condunit-blue.jpg" alt="Condensing unit with a large fan, compressor and gauges on a blue steel frame" loading="lazy"><figcaption class="cap">Condensing unit on a custom frame</figcaption></figure>
             <figure class="sl"><img src="img/control-panel.jpg" alt="Open motor control panel with contactors, relays and terminal rows" loading="lazy"><figcaption class="cap">Motor control panel</figcaption></figure>
           </div>
@@ -210,7 +212,7 @@ p{margin:0}a{color:inherit}img{display:block;max-width:100%}ul,ol{margin:0;paddi
         <h3>Central AC, ducting and water chillers</h3>
         <p class="txt">Central and industrial air conditioning for offices, factories, hospitals and auditoriums: air handling units, ducting fabricated to fit the building, and water, brine or glycol chillers for comfort and process cooling.</p>
         <ul class="incl"><li>Central AC and ventilation</li><li>AHUs and custom ducting</li><li>Water, brine and glycol chillers</li><li>Industrial process cooling</li></ul>
-        <p class="proof"><b>100 RT</b><span>Custom-built central AC for Eurasia Food Processing, plus central HVAC for the Rema Tea head office complex</span></p>
+        <p class="proof"><b>300 TR</b><span>Central AC for Eurasia Food Processing and Noakhali Good Food Limited (NGFL), plus central HVAC for the Rema Tea head office complex</span></p>
       </article>
 
       <article class="ch" id="marine" data-k="marine">
@@ -219,14 +221,14 @@ p{margin:0}a{color:inherit}img{display:block;max-width:100%}ul,ol{margin:0;paddi
         <h3>Air conditioning and refrigeration for ships</h3>
         <p class="txt">Systems built for vibration, salt air and tight machine rooms: central HVAC for passenger vessels, marine refrigeration machine rooms and provision cold rooms, installed alongside the shipyard and serviced after delivery.</p>
         <ul class="incl"><li>Central HVAC for passenger vessels</li><li>Marine refrigeration machine rooms</li><li>Provision chillers and freezers</li><li>Maintenance for naval and commercial fleets</li></ul>
-        <p class="proof"><b>100 RT</b><span>Central HVAC for the sea-going cruise ship Karnafully Express, Cox's Bazar to St. Martin</span></p>
+        <p class="proof"><b>7 × 100 TR</b><span>Central HVAC for the sea-going cruise ship Karnafully Express, Cox's Bazar to St. Martin</span></p>
       </article>
 
       <article class="ch" id="fabrication" data-k="fabrication">
         <div class="mimg mslide">
         <div class="slider">
           <div class="track" tabindex="0" aria-label="Fabrication photos, use arrow keys to browse">
-            <figure class="sl"><img src="img/toll-plaza-rfid.jpg" alt="Toll plaza with white steel arches, booths and RFID lanes" loading="lazy"><figcaption class="cap">Toll plaza fabricated by Rassco, Mayor Hanif Flyover, Dhaka</figcaption></figure>
+            <figure class="sl"><img src="img/toll-plaza-mhf.jpg" alt="Toll plaza with white steel arches over the booths and lanes" loading="lazy"><figcaption class="cap">Toll plaza fabricated by Rassco, Mayor Hanif Flyover, Dhaka</figcaption></figure>
             <figure class="sl"><img src="img/condunit-blue.jpg" alt="Condensing unit with a large fan, compressor and gauges on a blue steel frame" loading="lazy"><figcaption class="cap">Condensing unit on a custom frame</figcaption></figure>
             <figure class="sl"><img src="img/control-panel.jpg" alt="Open motor control panel with contactors, relays and terminal rows" loading="lazy"><figcaption class="cap">Motor control panel</figcaption></figure>
           </div>
@@ -266,7 +268,7 @@ p{margin:0}a{color:inherit}img{display:block;max-width:100%}ul,ol{margin:0;paddi
 <style>
 .proc{background:var(--ice)}
 .steps{display:grid;gap:28px;margin-top:clamp(32px,5vw,56px);position:relative}
-.steps::before{content:"";position:absolute;left:23px;top:12px;bottom:12px;border-left:3px solid var(--cu);border-radius:3px;opacity:.85}
+.steps::before{content:"";position:absolute;left:23px;top:12px;bottom:12px;border-left:3px solid var(--cu2);border-radius:3px;opacity:.85}
 .steps li{position:relative;padding-left:76px}
 .steps .n{position:absolute;left:0;top:0;width:49px;height:49px;border-radius:50%;background:#fff;border:3px solid var(--cu);display:grid;place-items:center;font-weight:700;color:var(--cu)}
 .steps h3{font-size:21px;padding-top:10px;margin-bottom:6px}
@@ -274,7 +276,7 @@ p{margin:0}a{color:inherit}img{display:block;max-width:100%}ul,ol{margin:0;paddi
 .after{margin-top:clamp(32px,4vw,48px);padding:22px 24px;background:#fff;border-radius:6px;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline}
 .after b{font-size:19px}
 .after span{color:var(--muted)}
-@media(min-width:900px){.steps{grid-template-columns:repeat(5,minmax(0,1fr));gap:24px}.steps::before{left:24px;right:calc(20% - 24px);top:23px;bottom:auto;border-left:0;border-top:3px solid var(--cu)}.steps li{padding:76px 0 0}.steps h3{padding-top:0}}
+@media(min-width:900px){.steps{grid-template-columns:repeat(5,minmax(0,1fr));gap:24px}.steps::before{left:24px;right:calc(20% - 24px);top:23px;bottom:auto;border-left:0;border-top:3px solid var(--cu2)}.steps li{padding:76px 0 0}.steps h3{padding-top:0}}
 </style>
 <div class="wrap">
   <h2>Turnkey, from drawing to handover</h2>
@@ -296,7 +298,7 @@ p{margin:0}a{color:inherit}img{display:block;max-width:100%}ul,ol{margin:0;paddi
 .rec .lead{color:var(--sod)}
 .figs{display:grid;gap:0 40px;margin-top:clamp(32px,5vw,56px);grid-template-columns:minmax(0,1fr)}
 .figs li{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;padding:22px 0;border-top:1px solid var(--lined)}
-.figs b{font-size:clamp(30px,3.2vw,40px);font-weight:700;font-stretch:110%;line-height:1;color:#fff}
+.figs b{font-size:clamp(30px,3.2vw,40px);font-weight:700;font-stretch:104%;line-height:1;color:#fff}
 .figs b small{font-size:.5em;font-weight:500;color:var(--cu2)}
 .figs span{color:var(--sod);font-size:16px}
 .figs em{font-style:normal;color:#fff;font-weight:600}
@@ -314,8 +316,8 @@ p{margin:0}a{color:inherit}img{display:block;max-width:100%}ul,ol{margin:0;paddi
   <p class="lead">A selection of the systems we have designed, built and commissioned.</p>
   <ul class="figs">
     <li><b>5 × 2,000 <small>MT</small></b><span><em>Cold storage</em> for BADC at Gabtoli, Pakundia, Kashimpur, Thakurgaon and Bogra</span></li>
-    <li><b>100 <small>RT</small></b><span><em>Central HVAC</em> for the passenger cruise ship Karnafully Express, Karnafully Ship Builders</span></li>
-    <li><b>100 <small>RT</small></b><span><em>Central AC</em> custom-built for Eurasia Food Processing</span></li>
+    <li><b>7 × 100 <small>TR</small></b><span><em>Central HVAC</em> for the passenger cruise ship Karnafully Express, Karnafully Ship Builders</span></li>
+    <li><b>300 <small>TR</small></b><span><em>Central AC</em> for Eurasia Food Processing and Noakhali Good Food Limited (NGFL)</span></li>
     <li><b>500 <small>kg/hr</small></b><span><em>IQF</em> installed and commissioned in a food processing plant</span></li>
     <li><b>400 <small>MT</small></b><span><em>PU-panel cold storage</em> for Virgo Fish &amp; Agro Processing</span></li>
     <li><b>300 <small>MT</small></b><span><em>PU-panel cold storage</em> for Eurasia Food Processing</span></li>
@@ -372,9 +374,12 @@ p{margin:0}a{color:inherit}img{display:block;max-width:100%}ul,ol{margin:0;paddi
 .sect li{padding:6px 0;font-size:16px;border-bottom:1px solid var(--line)}
 @media(min-width:640px){.sect{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:1000px){.sect{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.brands{margin-top:clamp(36px,5vw,56px);display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
-.brands p{color:var(--muted);margin-right:6px}
-.brands span{padding:8px 14px;background:#fff;border-radius:4px;font-weight:600;font-stretch:110%}
+.brands{margin-top:clamp(40px,6vw,64px)}
+.brands p{color:var(--muted);margin-bottom:16px;font-size:16px}
+.blist{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.blist li{background:#fff;border-radius:6px;padding:18px 14px 12px;display:grid;justify-items:center;gap:10px;align-content:space-between}
+.blist img{height:52px;width:auto;max-width:100%;object-fit:contain}
+.blist span{font-size:14px;color:var(--muted)}
 </style>
 <div class="wrap">
   <h2>Trusted across Bangladesh</h2>
@@ -387,7 +392,7 @@ p{margin:0}a{color:inherit}img{display:block;max-width:100%}ul,ol{margin:0;paddi
     <div><h3>Industry and corporate</h3><ul><li>Grameenphone</li><li>United Group</li><li>Orion Group</li><li>Abdul Monem Limited</li><li>Sikder Group</li><li>Karnaphuly Ship Builders</li><li>Karnafully Rayon &amp; Chemicals</li><li>Dynamic Textile Industries</li><li>Confidence Battery</li><li>Manha Data Center</li></ul></div>
     <div><h3>Seafood, meat and processing</h3><ul><li>Virgo Fish &amp; Agro Processing</li><li>Conception Sea Foods, Cox's Bazar</li><li>Noakhali Gold Foods</li><li>Bangle Meat Processing</li><li>Direct Fresh</li><li>Ashik Food Products, Sylhet</li><li>Global Beverage Industries</li></ul></div>
   </div>
-  <div class="brands"><p>We install and service equipment from</p><span>Bitzer</span><span>Bock</span><span>Danfoss</span><span>Alco Controls</span><span>Roller</span><span>Frimetal</span></div>
+  <div class="brands"><p>We install and service equipment from</p><ul class="blist"><li><img src="img/brands/bitzer.png" alt="Bitzer logo" width="334" height="120" loading="lazy"><span>Bitzer</span></li><li><img src="img/brands/bock.png" alt="Bock logo" width="212" height="120" loading="lazy"><span>Bock</span></li><li><img src="img/brands/danfoss.png" alt="Danfoss logo" width="287" height="120" loading="lazy"><span>Danfoss</span></li><li><img src="img/brands/maneurop.png" alt="Maneurop logo" width="420" height="115" loading="lazy"><span>Maneurop</span></li><li><img src="img/brands/alco-controls.png" alt="Alco Controls logo" width="243" height="120" loading="lazy"><span>Alco Controls</span></li><li><img src="img/brands/roller.png" alt="Roller logo" width="331" height="120" loading="lazy"><span>Roller</span></li><li><img src="img/brands/frimetal.png" alt="Frimetal logo" width="420" height="80" loading="lazy"><span>Frimetal</span></li><li><img src="img/brands/lotus.png" alt="Lotus logo" width="295" height="120" loading="lazy"><span>Lotus</span></li><li><img src="img/brands/kingstar.png" alt="Kingstar logo" width="375" height="120" loading="lazy"><span>Kingstar</span></li><li><img src="img/brands/bally.png" alt="Bally logo" width="309" height="120" loading="lazy"><span>Bally</span></li></ul></div>
 </div>
 </section>
 
@@ -398,9 +403,9 @@ p{margin:0}a{color:inherit}img{display:block;max-width:100%}ul,ol{margin:0;paddi
 .abt p.body{color:var(--muted);margin-top:16px;max-width:60ch}
 .tl{margin-top:30px;display:grid;gap:0}
 .tl li{display:grid;grid-template-columns:76px minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid var(--line)}
-.tl b{font-size:22px;font-weight:700;font-stretch:110%;color:var(--cu)}
+.tl b{font-size:22px;font-weight:700;font-stretch:104%;color:var(--cu)}
 .tl span{font-size:16px}
-.ph img{width:100%;border-radius:6px;aspect-ratio:3/2;object-fit:cover}
+.ph img{width:100%;height:auto;border-radius:6px;aspect-ratio:3/2;object-fit:cover}
 .ph figcaption{margin-top:8px;font-size:14px;color:var(--muted)}
 .ph{margin:0}
 .recog{display:grid;gap:22px 40px;margin-top:clamp(40px,6vw,72px);padding:clamp(22px,3vw,36px);background:var(--deep);color:#fff;border-radius:8px;grid-template-columns:minmax(0,1fr)}
@@ -420,17 +425,17 @@ p{margin:0}a{color:inherit}img{display:block;max-width:100%}ul,ol{margin:0;paddi
       <ol class="tl">
         <li><b>1983</b><span>Rassco Engineering Works founded as a partnership firm</span></li>
         <li><b>1999</b><span>Incorporated as Rassco Engineering Limited</span></li>
-        <li><b>2026</b><span>Our team serves as session judges at the 51st International Convention on Quality Control Circles, Dhaka</span></li>
+        <li><b>2026</b><span>Rassco honoured as a session judge at the 51st International Convention on Quality Control Circles, Dhaka</span></li>
       </ol>
     </div>
-    <figure class="ph"><img src="img/team.jpg" alt="Three Rassco technicians in branded caps and polo shirts" loading="lazy"><figcaption>Rassco field technicians</figcaption></figure>
+    <figure class="ph"><img src="img/team-illustration.svg" alt="Illustration of five Rassco workers in navy caps and polo shirts, each with the Rassco logo, arms crossed" width="1200" height="800" loading="lazy"><figcaption>The Rassco field team</figcaption></figure>
   </div>
 
   <div class="recog">
-    <img src="img/award.jpg" alt="Two Rassco representatives holding awards in front of the 51st ICQCC-2026 Dhaka backdrop" loading="lazy">
+    <img src="img/award.jpg" alt="Rassco representatives holding session judge awards in front of the 51st ICQCC-2026 Dhaka backdrop" loading="lazy">
     <div>
       <h3>Recognised for quality</h3>
-      <p>Two members of the Rassco team were honoured as session judges at the 51st International Convention on Quality Control Circles (ICQCC-2026), held in Dhaka on 18 to 20 November 2026 and organised by the Bangladesh Society for Total Quality Management.</p>
+      <p>Rassco got honoured as a session judge at the 51st International Convention on Quality Control Circles (ICQCC-2026), held in Dhaka on 18 to 20 November 2026 and organised by the Bangladesh Society for Total Quality Management.</p>
       <div class="trade"><span>Local tenders</span><span>International tenders</span><span>Turnkey projects</span><span>Sub-contracts</span><span>Special assignments</span></div>
     </div>
   </div>
@@ -457,6 +462,8 @@ input:focus,select:focus,textarea:focus{outline:3px solid rgba(29,111,224,.35);b
 .two{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
 @media(min-width:600px){.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
 #fmsg{font-size:15px;color:var(--muted)}
+#fmsg.ok{color:#0b7a3e;font-weight:600}#fmsg.err{color:#b42318;font-weight:600}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 .map{margin-top:clamp(40px,6vw,64px);display:grid;gap:22px 48px;grid-template-columns:minmax(0,1fr)}
 .map h3{font-size:clamp(22px,2.2vw,28px)}
 .map-head p{color:var(--sod);margin-top:8px}
@@ -493,8 +500,9 @@ input:focus,select:focus,textarea:focus{outline:3px solid rgba(29,111,224,.35);b
       <label for="f-svc">Service<select id="f-svc" name="service"><option>Refrigeration and cold storage</option><option>Air conditioning and chillers</option><option>Marine RHVAC</option><option>Custom fabrication</option><option>Environment control</option><option>Kitchen solutions</option><option>Maintenance or AMC</option></select></label>
     </div>
     <label for="f-msg">About the project<textarea id="f-msg" name="message" placeholder="Location, size, products to be stored or rooms to be cooled, timeline"></textarea></label>
-    <button class="btn cu" type="submit">Write the email</button>
-    <p id="fmsg" role="status">This opens your email app with your details filled in, addressed to talukdermsi@yahoo.com.</p>
+    <input type="text" name="_honey" id="f-hp" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp">
+    <button class="btn cu" type="submit" id="f-send">Send enquiry</button>
+    <p id="fmsg" role="status">Your enquiry goes straight to info@rasscoeng.com.</p>
   </form>
 </div>
 <div class="wrap map">
@@ -591,21 +599,39 @@ input:focus,select:focus,textarea:focus{outline:3px solid rgba(29,111,224,.35);b
     }
   });
 
-  // enquiry form: compose an email (the site has no server)
+  // enquiry form: posts to info@rasscoeng.com through FormSubmit (the site itself has no server)
   const form = document.getElementById('enq');
   const msg = document.getElementById('fmsg');
-  form.addEventListener('submit', e => {
+  const sendBtn = document.getElementById('f-send');
+  const say = (text, cls) => { msg.textContent = text; msg.className = cls || ''; };
+  form.addEventListener('submit', async e => {
     e.preventDefault();
     const v = id => document.getElementById(id).value.trim();
     if (!v('f-name') || !v('f-phone')) {
-      msg.textContent = 'Please add your name and phone number.';
+      say('Please add your name and phone number.', 'err');
       (v('f-name') ? document.getElementById('f-phone') : document.getElementById('f-name')).focus();
       return;
     }
-    const body = `Name: ${v('f-name')}\nCompany: ${v('f-org')}\nPhone: ${v('f-phone')}\nService: ${v('f-svc')}\n\n${v('f-msg')}`;
-    const href = 'mailto:talukdermsi@yahoo.com?subject=' + encodeURIComponent('Site visit request: ' + v('f-svc')) + '&body=' + encodeURIComponent(body);
-    msg.textContent = 'Your email app should open with the message ready to send. If it doesn\u2019t, email talukdermsi@yahoo.com or call +880 1713-065755.';
-    try { window.location.href = href; } catch (err) {}
+    if (v('f-hp')) return;                       // spam trap
+    sendBtn.disabled = true; sendBtn.textContent = 'Sending\u2026'; say('Sending your enquiry\u2026');
+    try {
+      const r = await fetch('https://formsubmit.co/ajax/info@rasscoeng.com', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({
+          _subject: 'Website enquiry: ' + v('f-svc') + ' from ' + v('f-name'),
+          _template: 'table', _captcha: 'false',
+          Name: v('f-name'), Company: v('f-org'), Phone: v('f-phone'), Service: v('f-svc'), Message: v('f-msg')
+        })
+      });
+      const data = await r.json().catch(() => ({}));
+      if (r.ok && String(data.success) === 'true') {
+        form.reset();
+        say('Thank you. Your enquiry has been sent to info@rasscoeng.com and we will get back to you soon.', 'ok');
+      } else { throw new Error(data.message || r.status); }
+    } catch (err) {
+      say('Sorry, your enquiry could not be sent just now. Please call +880 1713-065755 or email info@rasscoeng.com.', 'err');
+    } finally { sendBtn.disabled = false; sendBtn.textContent = 'Send enquiry'; }
   });
 }
 </script>
