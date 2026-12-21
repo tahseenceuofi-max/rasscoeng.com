@@ -610,7 +610,8 @@ input:focus,select:focus,textarea:focus{outline:3px solid rgba(29,111,224,.35);b
 <footer class="foot">
 <style>
 .foot{background:var(--deeper);color:var(--sod);padding:32px max(5vw,16px)}
-.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;align-items:center;font-size:15px}
+/* keep the footer clear of the floating buttons (136px wide, 16px from the edge; 48px on phones) */
+.foot .wrap{--fab:168px;padding-right:max(0px,calc(var(--fab) - max(5vw,16px,(100vw - 1240px)/2)));display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;align-items:center;font-size:15px}
 .fl{display:flex;align-items:center;gap:12px}.fl img{width:92px;height:auto}
 .foot nav{display:flex;flex-wrap:wrap;gap:0 6px}
 .foot nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 8px;text-decoration:none}
@@ -618,6 +619,7 @@ input:focus,select:focus,textarea:focus{outline:3px solid rgba(29,111,224,.35);b
 .foot nav .staff{margin-left:6px;border-left:1px solid var(--lined);padding-left:14px}
 .foot .nap{order:3;flex-basis:100%;font-style:normal;font-size:14px;color:var(--sod);border-top:1px solid var(--lined);padding-top:14px}
 .foot .nap a{color:inherit}
+@media(max-width:560px){.foot .wrap{--fab:76px}}
 </style>
 <div class="wrap">
   <p class="fl"><img src="img/rassco-logo.svg" alt="RASSCO" width="92" height="18"><span>Engineering Limited, © 2026</span></p>
