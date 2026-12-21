@@ -70,11 +70,11 @@ p{margin:0}a{color:inherit}img{display:block;max-width:100%}ul,ol{margin:0;paddi
 .logo img{width:132px;height:auto}
 .logo span{font-size:13px;line-height:1.2;color:var(--sod);border-left:1px solid var(--lined);padding-left:12px}
 .menu{display:flex;align-items:center;gap:4px}
-.menu a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;color:var(--sod);font-size:16px}
+.menu a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;white-space:nowrap;text-decoration:none;color:var(--sod);font-size:16px}
 .menu a:hover{color:#fff}
 .menu .call{color:#fff;border:1.5px solid var(--cu2);border-radius:4px;margin-left:10px;font-weight:600}
 .mtog{display:none;min-height:44px;padding:0 14px;border:1.5px solid var(--lined);border-radius:4px;background:none;color:#fff;font-family:inherit;font-weight:600;font-size:16px;cursor:pointer}
-@media(max-width:960px){
+@media(max-width:1220px){
  .mtog{display:inline-flex;align-items:center}
  .menu{display:none;position:absolute;left:0;right:0;top:68px;flex-direction:column;align-items:stretch;background:var(--deeper);padding:8px max(5vw,16px) 18px;border-top:1px solid var(--lined)}
  .top.open .menu{display:flex}
@@ -88,7 +88,7 @@ p{margin:0}a{color:inherit}img{display:block;max-width:100%}ul,ol{margin:0;paddi
   </a>
   <button class="mtog" id="mtog" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
   <nav class="menu" id="menu" aria-label="Main">
-    <a href="#services">Services</a><a href="#ac-service">AC repair and AMC</a><a href="#process">How we work</a><a href="#projects">Projects</a><a href="#clients">Clients</a><a href="#about">About</a><a href="#contact">Contact</a>
+    <a href="#services">Services</a><a href="#ac-service">AC repair and AMC</a><a href="#process">How we work</a><a href="#projects">Projects</a><a href="#clients">Clients</a><a href="#about">About</a><a href="#contact">Contact</a><a href="booking/">Book a visit</a>
     <a class="call" href="tel:+8801713065755">+880 1713-065755</a>
   </nav>
 </div>
@@ -113,7 +113,7 @@ p{margin:0}a{color:inherit}img{display:block;max-width:100%}ul,ol{margin:0;paddi
     <p class="since">RHVAC engineers in Dhaka since 1983</p>
     <h1>Complete Refrigeration and HVAC, built in&#8209;house</h1>
     <p class="lead">Rassco Engineering designs, fabricates, installs and maintains industrial refrigeration, air conditioning, marine HVAC, kitchen, laundry and environment systems for hotels, hospitals, food processors, shipyards and public projects across Bangladesh. We also repair home and office ACs and look after them under annual maintenance contracts (AMC).</p>
-    <div class="ctas"><a class="btn cu" href="#contact">Request a site visit</a><a class="btn" href="#services">Explore our services</a></div>
+    <div class="ctas"><a class="btn cu" href="booking/">Book a visit</a><a class="btn" href="#services">Explore our services</a></div>
   </div>
 </div>
 </section>
@@ -333,7 +333,7 @@ p{margin:0}a{color:inherit}img{display:block;max-width:100%}ul,ol{margin:0;paddi
       <h3>Domestic AC repair</h3>
       <p>When an air conditioner stops cooling, leaks or trips, a Rassco technician finds the fault and puts it right.</p>
       <ul class="ticks"><li>Not cooling, or cooling weakly</li><li>Water dripping indoors</li><li>Won't start or trips the breaker</li><li>Noise, smell or ice on the pipes</li></ul>
-      <a class="btn cu" href="#contact" data-svc="Home or office AC repair">Book an AC repair</a>
+      <a class="btn cu" href="booking/?service=Home%20or%20office%20AC%20repair">Book an AC repair</a>
     </article>
     <article class="card">
       <h3>Domestic AMC</h3>
@@ -622,7 +622,7 @@ input:focus,select:focus,textarea:focus{outline:3px solid rgba(29,111,224,.35);b
 <div class="wrap">
   <p class="fl"><img src="img/rassco-logo.svg" alt="RASSCO" width="92" height="18"><span>Engineering Limited, © 2026</span></p>
   <address class="nap">Rassco Engineering Limited, Plot 48, Road 01, Block D, Section 12, Pallabi, Dhaka 1216. <a href="tel:+8801713065755">01713-065755</a>, <a href="mailto:info@rasscoeng.com">info@rasscoeng.com</a></address>
-  <nav aria-label="Footer"><a href="#services">Services</a><a href="#projects">Projects</a><a href="#clients">Clients</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="#contact">Contact</a><a href="mail/" class="staff">Staff email</a></nav>
+  <nav aria-label="Footer"><a href="#services">Services</a><a href="#projects">Projects</a><a href="#clients">Clients</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="#contact">Contact</a><a href="booking/">Book a visit</a><a href="mail/" class="staff">Staff email</a></nav>
 </div>
 </footer>
 
@@ -929,6 +929,7 @@ input:focus,select:focus,textarea:focus{outline:3px solid rgba(29,111,224,.35);b
     }
     if (RX.human.test(t)) {
       if (/job|career|vacanc|hiring|cv|resume|intern/i.test(t)) return { blocks: handoff('For jobs at Rassco, please get in touch with our office.') };
+      if (/appointment|\bbook|schedule|technician|site visit|survey|send (a|someone)/i.test(t)) return { blocks: [{ p: 'You can ', a: ['book a visit here', 'booking/'], end: '. Pick the service, the urgency and the day that suits you.' }, { p: 'If it can\u2019t wait, call ', a: [PHONE, TEL], end: '.' }] };
       return { blocks: [...handoff('Prices, quotes, bookings and site visits are handled by our team, so they can check your exact needs.'), ...related()] };
     }
     if (RX.contact.test(t) && !(top && top.sc > 4 && !/where|address|office|phone|email|contact|call|number/i.test(t))) {
