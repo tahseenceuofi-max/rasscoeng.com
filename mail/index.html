@@ -20,6 +20,7 @@ html{-webkit-text-size-adjust:100%}
 body{margin:0;min-height:100vh;display:flex;flex-direction:column;font:17px/1.6 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--deeper)}
 h1,h2,.opt .btn{font-family:"Rajdhani","IBM Plex Sans",system-ui,sans-serif}
 h1,h2{margin:0;line-height:1.05}
+p{text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:7 3 3}
 p,ul{margin:0}
 ul{padding:0;list-style:none}
 a{color:inherit}
@@ -51,6 +52,7 @@ main{flex:1;padding:clamp(40px,8vw,96px) max(5vw,16px);background:
 .go{display:grid;gap:14px}
 .opt{display:grid;grid-template-columns:1fr auto;gap:6px 18px;align-items:center;padding:20px;border:1px solid var(--line);border-radius:6px;text-decoration:none;transition:border-color .15s,background-color .15s}
 .opt:hover{border-color:var(--azure);background:#f6fafd}
+.opt p{text-align:left}
 .opt h2{font-size:26px;grid-column:1}
 .opt p{grid-column:1;color:var(--muted);font-size:15px}
 .opt .btn{grid-column:2;grid-row:1/span 2;display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:4px;font-weight:700;font-size:19px;white-space:nowrap}
@@ -117,7 +119,7 @@ footer .wrap{max-width:1100px;margin:0 auto}
         </div>
         <div>
           <h2>Can't sign in?</h2>
-          <p>Use "Forgot password" on Zoho's sign-in page. If that doesn't work, ask the admin at <a href="mailto:info@rasscoeng.com">info@rasscoeng.com</a> to reset it from the admin console.</p>
+          <p>Use "Forgot password" on Zoho's sign-in page. If that doesn't work, ask the admin at <a href="mailto:info@rasscoeng.com">info@<wbr>rasscoeng.com</a> to reset it from the admin console.</p>
         </div>
       </div>
 
